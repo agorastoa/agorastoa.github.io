@@ -57,11 +57,11 @@
       text: 'Soft, warm and under $30: the cozy gifts everyone wants under the tree this year.',
       cta: { label: 'See the Christmas gift guide', href: 'gifts/christmas.html' },
       products: [
+        { name: 'Christmas Gift Box for Her', price: '6 gifts in 1', note: 'New pick', img: IMG('51BRYX5FryL'), href: AMZ('B0HJLRVTZN') },
+        { name: 'Red Christmas Gift Box', price: 'Gift box', note: 'New pick', img: 'assets/img/red-christmas-gift-box.jpg', href: 'https://link.amazon/B0fnr7vmJ' },
         { name: 'Candle Warmer Lamp', price: '$19.99', note: '70K+ bought last month', img: IMG('71t96oyL+UL'), href: AMZ('B0DZFGTCLR') },
         { name: 'Sherpa Wearable Blanket', price: '$29.99', note: 'Cozy gift for her', img: IMG('71l0Ob66+UL'), href: AMZ('B0FGTRB7ZG') },
-        { name: 'Fluffy Faux Fur Throw', price: '$13.48', note: '20K+ bought last month', img: IMG('71lQ6usyNEL'), href: AMZ('B0BPLB81LX') },
-        { name: 'Fuzzy Cozy Socks', price: '$8.99', note: 'Perfect stocking stuffer', img: IMG('71BCwXja2WL'), href: AMZ('B08GHNRG5Q') },
-        { name: 'Cloud Socks', price: '$9.99', note: 'Ultra soft', img: IMG('714eFThUDkL'), href: AMZ('B09319MZJN') }
+        { name: 'Fluffy Faux Fur Throw', price: '$13.48', note: '20K+ bought last month', img: IMG('71lQ6usyNEL'), href: AMZ('B0BPLB81LX') }
       ]
     }
   ];
