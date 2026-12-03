@@ -505,3 +505,8 @@ footer.site { background: #fae1d9; }
   .bf-band { flex-direction:column; align-items:flex-start; padding:30px 24px; }
 }
 @media (max-width:520px){ .rm-card p { display:none; } .rm-card h4 { font-size:1rem; } }
+
+/* Winter Style band on home: light cocoa/cream variant */
+.bf-band.winter-band { background:linear-gradient(120deg,#f6e9e1 0%,#ecd6ca 100%); color:#3d2f29; box-shadow:0 20px 44px rgba(138,90,68,.14); }
+.bf-band.winter-band h2 em, .bf-band.winter-band .gh-kicker { color:#9a5f4b; }
+.bf-band.winter-band p { color:#7a645c; }
