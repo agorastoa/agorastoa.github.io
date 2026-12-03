@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build Your Own Christmas Gift Basket · Agora</title>
+  <link rel="icon" href="../assets/img/logo.png">
+  <meta name="description" content="What to put in a Christmas gift basket: DIY basket ideas for her, for him and for teen girls, with every item linked on Amazon. Pick a base, fill it and wrap it.">
+  <link rel="canonical" href="https://agorastoa.github.io/gifts/build-your-basket.html">
+  <meta property="og:title" content="Build Your Own Christmas Gift Basket · Agora">
+  <meta property="og:description" content="DIY Christmas basket ideas for her, for him and for your girls, with every item linked on Amazon.">
+  <meta property="og:url" content="https://agorastoa.github.io/gifts/build-your-basket.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;700;800&family=Poppins:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .by-hero { display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center; text-align:left; padding:64px 20px 40px; }
+    .by-hero h1 { font-family:"Fraunces", Georgia, serif; font-size:clamp(2.4rem,5.4vw,3.8rem); line-height:1.04; margin:14px 0 16px; }
+    .by-hero h1 em { color:#a3263a; }
+    .by-hero > div > p { color:var(--muted); font-size:1.08rem; max-width:34em; }
+    .by-chips { display:flex; gap:10px; flex-wrap:wrap; margin-top:24px; }
+    .by-chips a { background:#fff; box-shadow:inset 0 0 0 2px var(--line); color:var(--ink); font-weight:800; font-size:.88rem; padding:8px 16px; border-radius:999px; text-decoration:none; transition:all .2s ease; }
+    .by-chips a:hover { background:var(--brand-gradient); color:#fff; box-shadow:none; }
+    .by-recipe { background:linear-gradient(160deg,#fff 0%,#fff6f1 100%); border-radius:28px; padding:28px 28px 22px; box-shadow:0 24px 50px rgba(163,38,58,.13); transform:rotate(1.5deg); animation:byFloat 8s ease-in-out infinite; }
+    .by-recipe h2 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.35rem; margin-bottom:14px; }
+    .by-recipe ol { list-style:none; padding:0; margin:0; display:grid; gap:10px; counter-reset:r; }
+    .by-recipe li { counter-increment:r; display:flex; gap:14px; align-items:baseline; padding-bottom:10px; border-bottom:1px dashed #ecd9cf; }
+    .by-recipe li:last-child { border-bottom:0; }
+    .by-recipe li::before { content:"0" counter(r); font-family:"Fraunces", Georgia, serif; color:#c9a15a; font-size:1.25rem; min-width:2ch; }
+    .by-recipe b { display:block; }
+    .by-recipe span { font-size:.88rem; color:var(--muted); }
+    @keyframes byFloat { 0%,100% { transform:rotate(1.5deg) translateY(0); } 50% { transform:rotate(.5deg) translateY(-8px); } }
+
+    .by-basket { --acc:#a3263a; --acc-soft:#fbe6e6; padding:64px 0; background:linear-gradient(160deg, #fffaf6 0%, var(--acc-soft) 100%); border-radius:40px; margin:14px; }
+    .by-grid { display:grid; grid-template-columns:5fr 6fr; gap:48px; align-items:start; }
+    .by-flip .by-photo { order:2; }
+    .by-photo { margin:0; position:sticky; top:24px; }
+    .by-photo img, .by-ph { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:26px; box-shadow:0 24px 50px rgba(47,42,40,.14); }
+    .by-ph { display:none; background:radial-gradient(circle at 30% 20%, #fff 0%, var(--acc-soft) 55%, #f3dcd2 100%); place-items:center; text-align:center; padding:30px; }
+    .by-ph span { display:block; font-family:"Poppins", sans-serif; letter-spacing:.3em; font-size:.75rem; color:var(--acc); margin-bottom:10px; }
+    .by-ph strong { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.1; color:var(--ink); }
+    .by-ph em { color:var(--acc); }
+    .by-noimg img { display:none; }
+    .by-noimg .by-ph { display:grid; }
+    .by-noimg figcaption { visibility:hidden; }
+    .by-photo figcaption { font-size:.78rem; color:var(--muted); text-align:center; margin-top:10px; }
+    .by-kind { display:inline-block; font-size:.74rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--acc); background:#fff; padding:6px 14px; border-radius:999px; }
+    .by-list h2 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:clamp(2rem,4vw,2.7rem); line-height:1.05; margin:14px 0 10px; }
+    .by-list h2 em { color:var(--acc); }
+    .by-intro { color:var(--muted); margin-bottom:18px; }
+    .by-list ol { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
+    .by-list li { display:flex; align-items:center; gap:14px; background:rgba(255,255,255,.85); border-radius:18px; padding:12px 14px; box-shadow:0 4px 16px rgba(47,42,40,.06); transition:transform .25s ease, box-shadow .25s ease, opacity .25s ease; }
+    .by-list li:hover { transform:translateX(4px); box-shadow:0 8px 22px rgba(47,42,40,.1); }
+    .by-list li.off { opacity:.5; }
+    .by-check { position:relative; flex-shrink:0; cursor:pointer; }
+    .by-check input { position:absolute; opacity:0; width:26px; height:26px; margin:0; cursor:pointer; }
+    .by-check span { display:block; width:26px; height:26px; border-radius:50%; box-shadow:inset 0 0 0 2px var(--acc); transition:background .2s ease; }
+    .by-check input:checked + span { background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/16px no-repeat; }
+    .by-check input:focus-visible + span { outline:3px solid #f2c6cf; outline-offset:2px; }
+    .by-t { flex:1; min-width:0; }
+    .by-cat { font-size:.68rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--acc); }
+    .by-t h4 { font-size:1rem; margin:0 0 1px; }
+    .by-t p { font-size:.85rem; color:var(--muted); margin:0; }
+    .by-price { flex-shrink:0; font-family:"Fraunces", Georgia, serif; font-size:.95rem; color:var(--ink); }
+    .by-btn { flex-shrink:0; background:var(--acc, #a3263a); color:#fff; font-weight:800; font-size:.85rem; text-decoration:none; padding:9px 18px; border-radius:999px; transition:filter .2s ease, transform .2s ease; }
+    .by-btn:hover { filter:brightness(1.12); transform:translateY(-1px); }
+    .by-total { margin-top:16px; background:#fff; border-radius:999px; padding:10px 20px; display:inline-block; font-size:.92rem; box-shadow:0 4px 16px rgba(47,42,40,.06); }
+    .by-total b { color:var(--acc); }
+
+    .by-finish { padding:64px 0 30px; }
+    .by-finish .section-title { text-align:center; }
+    .by-finish .section-intro { text-align:center; }
+    .by-fins { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; --acc:#a3263a; }
+    .by-fin { background:#fff; border-radius:22px; padding:22px 20px; box-shadow:0 8px 24px rgba(47,42,40,.06); display:flex; flex-direction:column; gap:6px; }
+    .by-fin h4 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.1rem; }
+    .by-fin p { color:var(--muted); font-size:.88rem; flex:1; }
+    .by-fin .by-btn { align-self:flex-start; margin-top:6px; }
+    .by-more { text-align:center; padding:20px 20px 60px; }
+    .by-more p { color:var(--muted); margin-bottom:16px; }
+    .by-more .btn { margin:4px; }
+    .by-note { font-size:.8rem; color:var(--muted); text-align:center; margin-top:18px; }
+
+    @media (max-width:860px){
+      .by-hero { grid-template-columns:1fr; gap:30px; text-align:center; padding-top:44px; }
+      .by-hero > div > p { margin:0 auto; }
+      .by-chips { justify-content:center; }
+      .by-recipe { max-width:420px; margin:0 auto; text-align:left; transform:none; animation:none; }
+      .by-basket { margin:10px 6px; border-radius:28px; padding:44px 0; }
+      .by-grid { grid-template-columns:1fr; gap:26px; }
+      .by-flip .by-photo { order:0; }
+      .by-photo { position:static; max-width:420px; margin:0 auto; width:100%; }
+      .by-fins { grid-template-columns:1fr 1fr; }
+    }
+    @media (max-width:520px){
+      .by-list li { flex-wrap:wrap; gap:10px 12px; }
+      .by-t { flex-basis:calc(100% - 40px); }
+      .by-price { margin-left:38px; margin-right:auto; }
+      .by-fins { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="../"><img src="../assets/img/logo.png" alt=""><span class="word">AGORA</span></a>
+    <nav>
+      <a href="../#spaces">Spaces</a>
+      <a href="christmas.html">Christmas</a>
+      <a href="./">Gift Ideas</a>
+      <a data-goatcounter-click="storefront-build-basket" data-goatcounter-title="Amazon Storefront (build your basket)" href="https://a.co/d/02xRM8Po" target="_blank" rel="sponsored noopener">Amazon Storefront</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap by-hero reveal">
+    <div>
+      <span class="pill">DIY Christmas gift baskets</span>
+      <h1>Build your own<br><em>Christmas basket</em></h1>
+      <p>Ready-made baskets are lovely, but the ones you put together yourself feel personal. Here is exactly what to put inside, for her, for him and for your girls. Tick what you want, skip what you don't, and shop each piece on Amazon.</p>
+      <div class="by-chips">
+        <a href="#mug-basket-for-her">Mug basket for her</a>
+        <a href="#cozy-night-basket">Cozy night basket</a>
+        <a href="#santa-mug-baskets">Santa mugs for your girls</a>
+        <a href="#basket-for-him">Basket for him</a>
+        <a href="#finishing-touches">Finishing touches</a>
+      </div>
+    </div>
+    <div class="by-recipe">
+      <h2>The basket formula</h2>
+      <ol>
+        <li><div><b>Pick a base</b><span>A basket, a box or a big holiday mug.</span></div></li>
+        <li><div><b>Add something cozy</b><span>Socks, a throw or a candle.</span></div></li>
+        <li><div><b>Add a treat for her (or him)</b><span>Beauty, grooming or a little tech.</span></div></li>
+        <li><div><b>Something sweet</b><span>Chocolate, candy canes or snacks.</span></div></li>
+        <li><div><b>Finish it</b><span>Crinkle paper, a big bow and a tag.</span></div></li>
+      </ol>
+    </div>
+  </div>
+
+  <section id="mug-basket-for-her" class="by-basket" style="--acc:#a3263a;--acc-soft:#fbe6e6">
+    <div class="wrap by-grid">
+      <figure class="by-photo reveal">
+        <img src="../assets/img/basket-mug-for-her.jpg" alt="Holly Christmas mug filled with cozy socks, a lip gloss, a hand sanitizer mist and chocolate truffles" loading="lazy" onerror="this.parentNode.classList.add('by-noimg')">
+        <div class="by-ph"><span>Agora</span><strong>The Christmas mug basket<br><em>for her</em></strong></div>
+        <figcaption>Basket styled with AI. Every item on the list is a real Amazon find.</figcaption>
+      </figure>
+      <div class="by-list reveal">
+        <span class="by-kind">For her · Under $60</span>
+        <h2>The Christmas mug basket<br><em>for her</em></h2>
+        <p class="by-intro">A pretty holiday mug filled to the top with little things she will actually use. Small, sweet and so easy to wrap.</p>
+        <ol>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="12" data-hi="22" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">The base</span><h4>Holly Christmas Mug</h4><p>White ceramic with holly and berries. The mug is the basket.</p></div>
+            <span class="by-price">$12&ndash;22</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-holly-christmas-mug" data-goatcounter-title="Holly Christmas Mug (build your basket)" href="https://www.amazon.com/s?k=holly+christmas+mug+ceramic+large&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="8" data-hi="16" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Cozy</span><h4>Knit Christmas Socks</h4><p>Cream and red, rolled up and tied with a bow.</p></div>
+            <span class="by-price">$8&ndash;16</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-knit-christmas-socks" data-goatcounter-title="Knit Christmas Socks (build your basket)" href="https://www.amazon.com/s?k=womens+christmas+knit+socks+cream+red&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="5" data-hi="12" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Beauty</span><h4>Shimmer Lip Gloss</h4><p>A soft pink shine for every holiday party.</p></div>
+            <span class="by-price">$5&ndash;12</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-shimmer-lip-gloss" data-goatcounter-title="Shimmer Lip Gloss (build your basket)" href="https://www.amazon.com/s?k=shimmer+lip+gloss+pink&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="9" data-hi="15" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Practical</span><h4>Hydrating Hand Sanitizer Mist</h4><p>The pocket mist everyone wants this year.</p></div>
+            <span class="by-price">$9&ndash;15</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-hydrating-hand-sanitizer-mist" data-goatcounter-title="Hydrating Hand Sanitizer Mist (build your basket)" href="https://www.amazon.com/s?k=hydrating+hand+sanitizer+mist&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="5" data-hi="15" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Sweet</span><h4>Lindt Lindor Truffles</h4><p>Red foil truffles tucked between the gifts.</p></div>
+            <span class="by-price">$5&ndash;15</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-lindt-lindor-truffles" data-goatcounter-title="Lindt Lindor Truffles (build your basket)" href="https://www.amazon.com/dp/B00UXI3PEM?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="6" data-hi="10" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Finishing touch</span><h4>Burgundy Velvet Ribbon</h4><p>One big bow on the handle makes it look luxe.</p></div>
+            <span class="by-price">$6&ndash;10</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-burgundy-velvet-ribbon" data-goatcounter-title="Burgundy Velvet Ribbon (build your basket)" href="https://www.amazon.com/s?k=burgundy+velvet+ribbon+1+inch&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+        </ol>
+        <p class="by-total" aria-live="polite">Your basket: <b class="n"></b> items &middot; about <b class="r"></b></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="cozy-night-basket" class="by-basket by-flip" style="--acc:#b0674f;--acc-soft:#f8ebe3">
+    <div class="wrap by-grid">
+      <figure class="by-photo reveal">
+        <img src="../assets/img/basket-cozy-night.jpg" alt="Wicker basket with a faux fur throw, a candle, mini perfumes, a hand cream set, velvet scrunchies and fuzzy socks" loading="lazy" onerror="this.parentNode.classList.add('by-noimg')">
+        <div class="by-ph"><span>Agora</span><strong>The cozy night basket<br><em>for her</em></strong></div>
+        <figcaption>Basket styled with AI. Every item on the list is a real Amazon find.</figcaption>
+      </figure>
+      <div class="by-list reveal">
+        <span class="by-kind">For her · The big one</span>
+        <h2>The cozy night basket<br><em>for her</em></h2>
+        <p class="by-intro">Everything she needs for a slow winter evening: a soft throw, a candle, a little perfume and her favorite hand cream.</p>
+        <ol>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="35" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">The base</span><h4>Wicker Basket with Handle</h4><p>A classic basket with a soft cream liner.</p></div>
+            <span class="by-price">$20&ndash;35</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-wicker-basket-with-handle" data-goatcounter-title="Wicker Basket with Handle (build your basket)" href="https://www.amazon.com/dp/B0922JTTRF?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="15" data-hi="30" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Cozy</span><h4>Fluffy Faux Fur Throw</h4><p>Rolled up, it fills half the basket.</p></div>
+            <span class="by-price">$15&ndash;30</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-fluffy-faux-fur-throw" data-goatcounter-title="Fluffy Faux Fur Throw (build your basket)" href="https://www.amazon.com/dp/B0BPLB81LX?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="30" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Cozy</span><h4>Cinnamon Scented Candle</h4><p>The smell of Christmas in a classic jar.</p></div>
+            <span class="by-price">$20&ndash;30</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-cinnamon-scented-candle" data-goatcounter-title="Cinnamon Scented Candle (build your basket)" href="https://www.amazon.com/dp/B001L2MD2E?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="45" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Beauty</span><h4>Mini Perfume Gift Set</h4><p>A few mini scents so she can find her favorite.</p></div>
+            <span class="by-price">$20&ndash;45</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-mini-perfume-gift-set" data-goatcounter-title="Mini Perfume Gift Set (build your basket)" href="https://www.amazon.com/s?k=mini+perfume+gift+set+for+women&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="35" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Beauty</span><h4>Hand Cream Gift Trio</h4><p>Three minis in a pretty box.</p></div>
+            <span class="by-price">$20&ndash;35</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-hand-cream-gift-trio" data-goatcounter-title="Hand Cream Gift Trio (build your basket)" href="https://www.amazon.com/dp/B0HFNRZ1Q8?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="8" data-hi="12" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Little extra</span><h4>Velvet Scrunchies</h4><p>A small luxe touch she will wear every day.</p></div>
+            <span class="by-price">$8&ndash;12</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-velvet-scrunchies" data-goatcounter-title="Velvet Scrunchies (build your basket)" href="https://www.amazon.com/dp/B0BLVTZ5GZ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="8" data-hi="15" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Cozy</span><h4>Fuzzy Cozy Socks</h4><p>Soft, warm and always a hit.</p></div>
+            <span class="by-price">$8&ndash;15</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-fuzzy-cozy-socks" data-goatcounter-title="Fuzzy Cozy Socks (build your basket)" href="https://www.amazon.com/dp/B08GHNRG5Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+        </ol>
+        <p class="by-total" aria-live="polite">Your basket: <b class="n"></b> items &middot; about <b class="r"></b></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="santa-mug-baskets" class="by-basket" style="--acc:#d24f6c;--acc-soft:#fde7ec">
+    <div class="wrap by-grid">
+      <figure class="by-photo reveal">
+        <img src="../assets/img/basket-santa-mugs.jpg" alt="Two Santa face mugs filled with pink lip products, hand sanitizer mists, fluffy socks and candy canes" loading="lazy" onerror="this.parentNode.classList.add('by-noimg')">
+        <div class="by-ph"><span>Agora</span><strong>The Santa mug baskets<br><em>for your girls</em></strong></div>
+        <figcaption>Basket styled with AI. Every item on the list is a real Amazon find.</figcaption>
+      </figure>
+      <div class="by-list reveal">
+        <span class="by-kind">For teens & best friends · Under $45</span>
+        <h2>The Santa mug baskets<br><em>for your girls</em></h2>
+        <p class="by-intro">Make two, three or five: one Santa mug per friend, filled with pink beauty treats and a pair of fluffy socks.</p>
+        <ol>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="12" data-hi="22" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">The base</span><h4>Santa Face Mug</h4><p>Red and white ceramic, so cute on the shelf after Christmas.</p></div>
+            <span class="by-price">$12&ndash;22</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-santa-face-mug" data-goatcounter-title="Santa Face Mug (build your basket)" href="https://www.amazon.com/s?k=santa+face+mug+ceramic&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="15" data-hi="24" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Beauty</span><h4>Lip Sleeping Mask</h4><p>The cult berry lip mask in a mini jar.</p></div>
+            <span class="by-price">$15&ndash;24</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-lip-sleeping-mask" data-goatcounter-title="Lip Sleeping Mask (build your basket)" href="https://www.amazon.com/dp/B07XXPHQZK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="6" data-hi="15" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Beauty</span><h4>Tinted Lip Oil</h4><p>A glossy pink lip oil she will carry everywhere.</p></div>
+            <span class="by-price">$6&ndash;15</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-tinted-lip-oil" data-goatcounter-title="Tinted Lip Oil (build your basket)" href="https://www.amazon.com/s?k=tinted+lip+oil+pink&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="9" data-hi="15" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Practical</span><h4>Pink Hand Sanitizer Mist</h4><p>Pocket size, smells amazing.</p></div>
+            <span class="by-price">$9&ndash;15</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-pink-hand-sanitizer-mist" data-goatcounter-title="Pink Hand Sanitizer Mist (build your basket)" href="https://www.amazon.com/s?k=pink+hydrating+hand+sanitizer+mist&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="8" data-hi="15" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Cozy</span><h4>Pink Fluffy Socks</h4><p>Striped or Fair Isle, the fluffier the better.</p></div>
+            <span class="by-price">$8&ndash;15</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-pink-fluffy-socks" data-goatcounter-title="Pink Fluffy Socks (build your basket)" href="https://www.amazon.com/s?k=pink+fluffy+socks+women+christmas&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="4" data-hi="10" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Sweet</span><h4>Candy Canes</h4><p>Two in every mug, sticking out like a bouquet.</p></div>
+            <span class="by-price">$4&ndash;10</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-candy-canes" data-goatcounter-title="Candy Canes (build your basket)" href="https://www.amazon.com/s?k=candy+canes+individually+wrapped&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="6" data-hi="10" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Finishing touch</span><h4>Pink Crinkle Paper</h4><p>Fills the bottom so everything stands up.</p></div>
+            <span class="by-price">$6&ndash;10</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-pink-crinkle-paper" data-goatcounter-title="Pink Crinkle Paper (build your basket)" href="https://www.amazon.com/s?k=pink+crinkle+paper+shred&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+        </ol>
+        <p class="by-total" aria-live="polite">Your basket: <b class="n"></b> items &middot; about <b class="r"></b></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="basket-for-him" class="by-basket by-flip" style="--acc:#6b4a35;--acc-soft:#f1e8df">
+    <div class="wrap by-grid">
+      <figure class="by-photo reveal">
+        <img src="../assets/img/basket-for-him.jpg" alt="Wicker basket for him with a brown cap, white crew socks, a black tumbler, headphones, grooming products and beef jerky" loading="lazy" onerror="this.parentNode.classList.add('by-noimg')">
+        <div class="by-ph"><span>Agora</span><strong>The Christmas basket<br><em>for him</em></strong></div>
+        <figcaption>Basket styled with AI. Every item on the list is a real Amazon find.</figcaption>
+      </figure>
+      <div class="by-list reveal">
+        <span class="by-kind">For him · Under $150</span>
+        <h2>The Christmas basket<br><em>for him</em></h2>
+        <p class="by-intro">Brown, cream and black. A cap, cozy socks, a good tumbler and his favorite snacks: the basket he did not know he needed.</p>
+        <ol>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="35" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">The base</span><h4>Large Wicker Gift Basket</h4><p>Wide and sturdy, with room for the big stuff.</p></div>
+            <span class="by-price">$20&ndash;35</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-large-wicker-gift-basket" data-goatcounter-title="Large Wicker Gift Basket (build your basket)" href="https://www.amazon.com/s?k=large+wicker+gift+basket+empty&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="12" data-hi="25" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Style</span><h4>Brown Baseball Cap</h4><p>A clean classic cap in a warm brown.</p></div>
+            <span class="by-price">$12&ndash;25</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-brown-baseball-cap" data-goatcounter-title="Brown Baseball Cap (build your basket)" href="https://www.amazon.com/s?k=brown+baseball+cap+men&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="12" data-hi="20" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Cozy</span><h4>Athletic Crew Socks</h4><p>A fresh pack of white crew socks, always useful.</p></div>
+            <span class="by-price">$12&ndash;20</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-athletic-crew-socks" data-goatcounter-title="Athletic Crew Socks (build your basket)" href="https://www.amazon.com/s?k=mens+athletic+crew+socks+white&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="35" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Practical</span><h4>Insulated Tumbler with Handle</h4><p>Keeps his coffee hot all morning.</p></div>
+            <span class="by-price">$20&ndash;35</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-insulated-tumbler-with-handle" data-goatcounter-title="Insulated Tumbler with Handle (build your basket)" href="https://www.amazon.com/s?k=insulated+stainless+steel+mug+with+handle+black&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="15" data-hi="35" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Grooming</span><h4>Face Wash and Grooming Set</h4><p>A simple routine in one box.</p></div>
+            <span class="by-price">$15&ndash;35</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-face-wash-and-grooming-set" data-goatcounter-title="Face Wash and Grooming Set (build your basket)" href="https://www.amazon.com/s?k=mens+grooming+gift+set+face+wash&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="10" data-hi="25" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Snack</span><h4>Beef Jerky Pack</h4><p>The snack that disappears first.</p></div>
+            <span class="by-price">$10&ndash;25</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-beef-jerky-pack" data-goatcounter-title="Beef Jerky Pack (build your basket)" href="https://www.amazon.com/s?k=beef+jerky+gift+pack&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="25" data-hi="60" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Tech</span><h4>Wireless Earbuds</h4><p>For the gym, the commute and long calls.</p></div>
+            <span class="by-price">$25&ndash;60</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-wireless-earbuds" data-goatcounter-title="Wireless Earbuds (build your basket)" href="https://www.amazon.com/s?k=wireless+earbuds&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <label class="by-check"><input type="checkbox" data-lo="6" data-hi="10" checked><span></span></label>
+            <div class="by-t"><span class="by-cat">Finishing touch</span><h4>Brown Satin Ribbon</h4><p>A big brown bow ties it all together.</p></div>
+            <span class="by-price">$6&ndash;10</span>
+            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-brown-satin-ribbon" data-goatcounter-title="Brown Satin Ribbon (build your basket)" href="https://www.amazon.com/s?k=brown+satin+ribbon+wide&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+        </ol>
+        <p class="by-total" aria-live="polite">Your basket: <b class="n"></b> items &middot; about <b class="r"></b></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="finishing-touches" class="by-finish">
+    <div class="wrap">
+      <h2 class="section-title reveal">The finishing touches</h2>
+      <p class="section-intro reveal">The secret to a basket that looks store-bought: fill the bottom, wrap it, add a bow.</p>
+      <div class="by-fins">
+        <div class="by-fin reveal">
+          <h4>Kraft Crinkle Paper</h4><p>Fills any base and holds the gifts upright.</p><span class="by-price">$6&ndash;10</span>
+          <a class="by-btn" data-goatcounter-click="amazon-build-finishing-kraft-crinkle-paper" data-goatcounter-title="Kraft Crinkle Paper (build your basket)" href="https://www.amazon.com/s?k=kraft+crinkle+paper+shred&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+        </div>
+        <div class="by-fin reveal">
+          <h4>Clear Cellophane Basket Bags</h4><p>Wrap the whole basket like a florist does.</p><span class="by-price">$8&ndash;14</span>
+          <a class="by-btn" data-goatcounter-click="amazon-build-finishing-clear-cellophane-basket-bags" data-goatcounter-title="Clear Cellophane Basket Bags (build your basket)" href="https://www.amazon.com/s?k=clear+cellophane+gift+basket+bags&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+        </div>
+        <div class="by-fin reveal">
+          <h4>Christmas Gift Tags</h4><p>Write her name and a little note.</p><span class="by-price">$5&ndash;10</span>
+          <a class="by-btn" data-goatcounter-click="amazon-build-finishing-christmas-gift-tags" data-goatcounter-title="Christmas Gift Tags (build your basket)" href="https://www.amazon.com/s?k=christmas+gift+tags+kraft&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+        </div>
+        <div class="by-fin reveal">
+          <h4>Velvet Ribbon Set</h4><p>Red, green and cream for every basket.</p><span class="by-price">$8&ndash;14</span>
+          <a class="by-btn" data-goatcounter-click="amazon-build-finishing-velvet-ribbon-set" data-goatcounter-title="Velvet Ribbon Set (build your basket)" href="https://www.amazon.com/s?k=velvet+ribbon+christmas+set&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+        </div>
+      </div>
+      <p class="by-note">Prices are approximate ranges and change often on Amazon.</p>
+    </div>
+  </section>
+
+  <div class="by-more wrap reveal">
+    <p>Rather give a basket that is already done?</p>
+    <a class="btn btn-brand" href="christmas.html#top-gifts">Ready-made Christmas baskets</a>
+    <a class="btn btn-ghost" href="christmas.html">Christmas gifts for her</a>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p>As an Amazon Associate I earn from qualifying purchases.</p>
+    <p>© 2026 Agora · @agorastoa</p>
+  </div>
+</footer>
+
+<script>
+(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+els.forEach(function(e){io.observe(e)});})();
+(function(){
+  var KEY='agora-build-basket';
+  var saved={}; try{ saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){}
+  document.querySelectorAll('.by-basket').forEach(function(sec){
+    var boxes=sec.querySelectorAll('.by-check input');
+    boxes.forEach(function(b,i){ var k=sec.id+':'+i; if(k in saved) b.checked=!!saved[k]; });
+    function upd(){
+      var n=0,lo=0,hi=0;
+      boxes.forEach(function(b,i){ var li=b.closest('li'); li.classList.toggle('off',!b.checked); saved[sec.id+':'+i]=b.checked; if(b.checked){ n++; lo+=+b.dataset.lo; hi+=+b.dataset.hi; } });
+      sec.querySelector('.by-total .n').textContent=n;
+      sec.querySelector('.by-total .r').textContent=n?('$'+lo+'–'+hi):'$0';
+      try{ localStorage.setItem(KEY,JSON.stringify(saved)); }catch(e){}
+    }
+    boxes.forEach(function(b){ b.addEventListener('change',upd); });
+    upd();
+  });
+})();
+</script>
+<script data-goatcounter="https://agorastoa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
