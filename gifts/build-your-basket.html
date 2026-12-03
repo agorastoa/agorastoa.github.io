@@ -3,99 +3,151 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Build Your Own Christmas Gift Basket · Agora</title>
+  <title>Build Your Own Gift Basket · Agora</title>
   <link rel="icon" href="../assets/img/logo.png">
-  <meta name="description" content="What to put in a Christmas gift basket: DIY basket ideas for her, for him and for teen girls, with every item linked on Amazon. Pick a base, fill it and wrap it.">
+  <meta name="description" content="Build your own gift basket for Christmas, birthdays or just because: color-matched sets picked by Agora, or pick a basket, pajamas, slippers, a blanket, a scent and sweet extras step by step. Every item is on Amazon.">
   <link rel="canonical" href="https://agorastoa.github.io/gifts/build-your-basket.html">
-  <meta property="og:title" content="Build Your Own Christmas Gift Basket · Agora">
-  <meta property="og:description" content="DIY Christmas basket ideas for her, for him and for your girls, with every item linked on Amazon.">
+  <meta property="og:title" content="Build Your Own Gift Basket · Agora">
+  <meta property="og:description" content="Color-matched gift basket sets and a step by step basket builder, for her and for him. Add it all to your Amazon cart.">
   <meta property="og:url" content="https://agorastoa.github.io/gifts/build-your-basket.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Nunito:wght@400;700;800&family=Poppins:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/style.css">
   <style>
-    .by-hero { display:grid; grid-template-columns:1.15fr 1fr; gap:48px; align-items:center; text-align:left; padding:64px 20px 40px; }
-    .by-hero h1 { font-family:"Fraunces", Georgia, serif; font-size:clamp(2.4rem,5.4vw,3.8rem); line-height:1.04; margin:14px 0 16px; }
-    .by-hero h1 em { color:#a3263a; }
-    .by-hero > div > p { color:var(--muted); font-size:1.08rem; max-width:34em; }
-    .by-chips { display:flex; gap:10px; flex-wrap:wrap; margin-top:24px; }
-    .by-chips a { background:#fff; box-shadow:inset 0 0 0 2px var(--line); color:var(--ink); font-weight:800; font-size:.88rem; padding:8px 16px; border-radius:999px; text-decoration:none; transition:all .2s ease; }
-    .by-chips a:hover { background:var(--brand-gradient); color:#fff; box-shadow:none; }
-    .by-recipe { background:linear-gradient(160deg,#fff 0%,#fff6f1 100%); border-radius:28px; padding:28px 28px 22px; box-shadow:0 24px 50px rgba(163,38,58,.13); transform:rotate(1.5deg); animation:byFloat 8s ease-in-out infinite; }
-    .by-recipe h2 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.35rem; margin-bottom:14px; }
-    .by-recipe ol { list-style:none; padding:0; margin:0; display:grid; gap:10px; counter-reset:r; }
-    .by-recipe li { counter-increment:r; display:flex; gap:14px; align-items:baseline; padding-bottom:10px; border-bottom:1px dashed #ecd9cf; }
-    .by-recipe li:last-child { border-bottom:0; }
-    .by-recipe li::before { content:"0" counter(r); font-family:"Fraunces", Georgia, serif; color:#c9a15a; font-size:1.25rem; min-width:2ch; }
-    .by-recipe b { display:block; }
-    .by-recipe span { font-size:.88rem; color:var(--muted); }
-    @keyframes byFloat { 0%,100% { transform:rotate(1.5deg) translateY(0); } 50% { transform:rotate(.5deg) translateY(-8px); } }
+    :root { --xr:#a3263a; --gold:#c9a15a; }
+    .bh { display:grid; grid-template-columns:1.2fr 1fr; gap:48px; align-items:center; padding:64px 20px 36px; }
+    .bh h1 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:clamp(2.4rem,5.4vw,3.8rem); line-height:1.04; margin:14px 0 16px; }
+    .bh h1 em { color:var(--xr); }
+    .bh > div > p { color:var(--muted); font-size:1.08rem; max-width:34em; }
+    .bh-chips { display:flex; gap:10px; flex-wrap:wrap; margin-top:24px; }
+    .bh-chips a { background:#fff; box-shadow:inset 0 0 0 2px var(--line); color:var(--ink); font-weight:800; font-size:.88rem; padding:8px 16px; border-radius:999px; text-decoration:none; transition:all .2s ease; }
+    .bh-chips a:first-child, .bh-chips a:hover { background:var(--brand-gradient); color:#fff; box-shadow:none; }
+    .bh-how { background:linear-gradient(160deg,#fff 0%,#fff6f1 100%); border-radius:28px; padding:28px; box-shadow:0 24px 50px rgba(163,38,58,.13); transform:rotate(1.5deg); animation:bhFloat 8s ease-in-out infinite; }
+    .bh-how h2 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.35rem; margin-bottom:14px; }
+    .bh-how ol { list-style:none; padding:0; margin:0; counter-reset:r; display:grid; gap:12px; }
+    .bh-how li { counter-increment:r; display:flex; gap:14px; align-items:baseline; padding-bottom:12px; border-bottom:1px dashed #ecd9cf; }
+    .bh-how li:last-child { border-bottom:0; padding-bottom:0; }
+    .bh-how li::before { content:"0" counter(r); font-family:"Fraunces", Georgia, serif; color:var(--gold); font-size:1.3rem; }
+    .bh-how b { display:block; }
+    .bh-how span { font-size:.9rem; color:var(--muted); }
+    @keyframes bhFloat { 0%,100% { transform:rotate(1.5deg) translateY(0); } 50% { transform:rotate(.5deg) translateY(-8px); } }
 
-    .by-basket { --acc:#a3263a; --acc-soft:#fbe6e6; padding:64px 0; background:linear-gradient(160deg, #fffaf6 0%, var(--acc-soft) 100%); border-radius:40px; margin:14px; }
-    .by-grid { display:grid; grid-template-columns:5fr 6fr; gap:48px; align-items:start; }
-    .by-flip .by-photo { order:2; }
-    .by-photo { margin:0; position:sticky; top:24px; }
-    .by-photo img, .by-ph { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:26px; box-shadow:0 24px 50px rgba(47,42,40,.14); }
-    .by-ph { display:none; background:radial-gradient(circle at 30% 20%, #fff 0%, var(--acc-soft) 55%, #f3dcd2 100%); place-items:center; text-align:center; padding:30px; }
-    .by-ph span { display:block; font-family:"Poppins", sans-serif; letter-spacing:.3em; font-size:.75rem; color:var(--acc); margin-bottom:10px; }
-    .by-ph strong { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.1; color:var(--ink); }
-    .by-ph em { color:var(--acc); }
-    .by-noimg img { display:none; }
-    .by-noimg .by-ph { display:grid; }
-    .by-noimg figcaption { visibility:hidden; }
-    .by-photo figcaption { font-size:.78rem; color:var(--muted); text-align:center; margin-top:10px; }
-    .by-kind { display:inline-block; font-size:.74rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--acc); background:#fff; padding:6px 14px; border-radius:999px; }
-    .by-list h2 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:clamp(2rem,4vw,2.7rem); line-height:1.05; margin:14px 0 10px; }
-    .by-list h2 em { color:var(--acc); }
-    .by-intro { color:var(--muted); margin-bottom:18px; }
-    .by-list ol { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
-    .by-list li { display:flex; align-items:center; gap:14px; background:rgba(255,255,255,.85); border-radius:18px; padding:12px 14px; box-shadow:0 4px 16px rgba(47,42,40,.06); transition:transform .25s ease, box-shadow .25s ease, opacity .25s ease; }
-    .by-list li:hover { transform:translateX(4px); box-shadow:0 8px 22px rgba(47,42,40,.1); }
-    .by-list li.off { opacity:.5; }
-    .by-check { position:relative; flex-shrink:0; cursor:pointer; }
-    .by-check input { position:absolute; opacity:0; width:26px; height:26px; margin:0; cursor:pointer; }
-    .by-check span { display:block; width:26px; height:26px; border-radius:50%; box-shadow:inset 0 0 0 2px var(--acc); transition:background .2s ease; }
-    .by-check input:checked + span { background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/16px no-repeat; }
-    .by-check input:focus-visible + span { outline:3px solid #f2c6cf; outline-offset:2px; }
-    .by-t { flex:1; min-width:0; }
-    .by-cat { font-size:.68rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--acc); }
-    .by-t h4 { font-size:1rem; margin:0 0 1px; }
-    .by-t p { font-size:.85rem; color:var(--muted); margin:0; }
-    .by-price { flex-shrink:0; font-family:"Fraunces", Georgia, serif; font-size:.95rem; color:var(--ink); }
-    .by-btn { flex-shrink:0; background:var(--acc, #a3263a); color:#fff; font-weight:800; font-size:.85rem; text-decoration:none; padding:9px 18px; border-radius:999px; transition:filter .2s ease, transform .2s ease; }
-    .by-btn:hover { filter:brightness(1.12); transform:translateY(-1px); }
-    .by-total { margin-top:16px; background:#fff; border-radius:999px; padding:10px 20px; display:inline-block; font-size:.92rem; box-shadow:0 4px 16px rgba(47,42,40,.06); }
-    .by-total b { color:var(--acc); }
+    /* ideas */
+    .bi { padding:40px 0 56px; }
+    .bi .section-title, .bi .section-intro, .bb-sec .section-title, .bb-sec .section-intro { text-align:center; }
+    .bi-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+    .bi-card { --acc:var(--xr); background:#fff; border-radius:24px; overflow:hidden; box-shadow:0 10px 30px rgba(47,42,40,.07); display:flex; flex-direction:column; }
+    .bi-photo { margin:0; position:relative; }
+    .bi-photo img, .bi-ph { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; }
+    .bi-ph { display:none; place-items:center; text-align:center; padding:20px; background:radial-gradient(circle at 30% 20%, #fff 0%, #fbe9e4 55%, #f3dcd2 100%); }
+    .bi-ph span { display:block; font-family:"Poppins", sans-serif; letter-spacing:.3em; font-size:.7rem; color:var(--acc); margin-bottom:8px; }
+    .bi-ph strong { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.45rem; line-height:1.15; color:var(--ink); }
+    .bi-ph em, .bi-body h3 em { color:var(--acc); }
+    .bi-noimg img { display:none; } .bi-noimg .bi-ph { display:grid; }
+    .bi-body { padding:18px 18px 20px; display:flex; flex-direction:column; flex:1; }
+    .bi-body h3 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.2rem; line-height:1.2; }
+    .bi-body p { color:var(--muted); font-size:.88rem; margin:6px 0 10px; }
+    .bi-body ul { list-style:none; padding:0; margin:0 0 16px; display:flex; flex-wrap:wrap; gap:6px; flex:1; align-content:flex-start; }
+    .bi-body li { font-size:.74rem; font-weight:700; background:#faf1ec; border-radius:999px; padding:3px 10px; }
+    .bs-filter { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin:-4px 0 24px; }
+    .bs-filter button { border:0; font:inherit; font-weight:800; font-size:.85rem; padding:7px 16px; border-radius:999px; cursor:pointer; background:#fff; box-shadow:inset 0 0 0 2px var(--line); color:var(--ink); }
+    .bs-filter button[aria-pressed="true"] { background:var(--brand-gradient); color:#fff; box-shadow:none; }
+    .bs-grid { grid-template-columns:repeat(3,1fr); }
+    .bs-card { --acc:var(--xr); background:#fff; border-radius:24px; overflow:hidden; box-shadow:0 10px 30px rgba(47,42,40,.07); display:flex; flex-direction:column; }
+    .bs-card[hidden] { display:none; }
+    .bs-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:6px; }
+    .bs-dots { display:flex; }
+    .bs-dots i { width:18px; height:18px; border-radius:50%; margin-right:-5px; box-shadow:0 0 0 2px #fff, inset 0 0 0 1px rgba(0,0,0,.08); }
+    .bs-occ { font-size:.7rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--acc); }
+    .bi-body ul.bs-items { list-style:none; padding:0; margin:0 0 12px; flex:1; display:block; }
+    .bi-body .bs-items li { display:flex; justify-content:space-between; gap:10px; font-size:.85rem; font-weight:400; background:none; border-radius:0; padding:6px 0; border-bottom:1px dashed #f0e0d8; }
+    .bs-items a { text-decoration:none; font-weight:700; }
+    .bs-items a:hover { color:var(--acc); text-decoration:underline; }
+    .bs-items span { color:var(--muted); white-space:nowrap; font-family:"Fraunces", Georgia, serif; }
+    .bs-total { display:flex; justify-content:space-between; font-size:.9rem; margin-bottom:14px; }
+    .bs-total b { font-family:"Fraunces", Georgia, serif; color:var(--acc); }
+    .bs-act { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    .bs-cart { background:var(--acc); font-size:.88rem; padding:10px 18px; }
+    .bs-cart:hover { background:var(--acc); filter:brightness(1.1); }
+    .bi-go { border:0; background:none; cursor:pointer; font:inherit; font-weight:800; font-size:.85rem; color:var(--acc); text-decoration:underline; text-underline-offset:3px; }
+    .bb-opt { position:relative; }
+    .bb-sw { position:absolute; top:14px; right:14px; width:16px; height:16px; border-radius:50%; background:var(--sw); box-shadow:0 0 0 2px #fff, 0 0 0 3px rgba(0,0,0,.08); }
 
-    .by-finish { padding:64px 0 30px; }
-    .by-finish .section-title { text-align:center; }
-    .by-finish .section-intro { text-align:center; }
-    .by-fins { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; --acc:#a3263a; }
-    .by-fin { background:#fff; border-radius:22px; padding:22px 20px; box-shadow:0 8px 24px rgba(47,42,40,.06); display:flex; flex-direction:column; gap:6px; }
-    .by-fin h4 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.1rem; }
-    .by-fin p { color:var(--muted); font-size:.88rem; flex:1; }
-    .by-fin .by-btn { align-self:flex-start; margin-top:6px; }
-    .by-more { text-align:center; padding:20px 20px 60px; }
-    .by-more p { color:var(--muted); margin-bottom:16px; }
-    .by-more .btn { margin:4px; }
-    .by-note { font-size:.8rem; color:var(--muted); text-align:center; margin-top:18px; }
+    /* builder */
+    .bb-sec { padding:56px 0 64px; background:linear-gradient(180deg, #fffaf6 0%, #fbe9e4 100%); border-radius:40px; margin:14px; scroll-margin-top:10px; }
+    .bb-tabs { display:flex; justify-content:center; gap:8px; margin:0 auto 30px; background:#fff; padding:6px; border-radius:999px; width:max-content; box-shadow:0 6px 20px rgba(163,38,58,.08); }
+    .bb-tabs button { border:0; background:transparent; font:inherit; font-weight:800; padding:10px 26px; border-radius:999px; cursor:pointer; color:var(--muted); }
+    .bb-tabs button[aria-selected="true"] { background:var(--brand-gradient); color:#fff; }
+    .bb-layout { display:grid; grid-template-columns:1fr 300px; gap:28px; align-items:start; }
+    .bb-panel[hidden] { display:none; }
+    .bb-step { background:rgba(255,255,255,.7); border-radius:26px; padding:22px; margin-bottom:16px; }
+    .bb-step-h { display:flex; align-items:center; gap:12px; margin-bottom:14px; }
+    .bb-num { width:34px; height:34px; border-radius:50%; display:grid; place-items:center; background:var(--xr); color:#fff; font-family:"Fraunces", Georgia, serif; font-size:1.05rem; flex-shrink:0; }
+    .bb-step-h h3 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.35rem; }
+    .bb-hint { margin-left:auto; font-size:.72rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--xr); background:#fbe6e6; padding:4px 10px; border-radius:999px; }
+    .bb-step.done .bb-num { background:var(--gold); }
+    .bb-opts { display:grid; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:12px; }
+    .bb-opt { background:#fff; border-radius:18px; padding:16px 14px 14px; display:flex; flex-direction:column; gap:4px; box-shadow:0 0 0 2px transparent, 0 4px 14px rgba(47,42,40,.05); transition:box-shadow .2s ease, transform .2s ease; }
+    .bb-opt:hover { transform:translateY(-2px); }
+    .bb-opt.on { box-shadow:0 0 0 2px var(--xr), 0 8px 22px rgba(163,38,58,.14); }
+    .bb-ic { width:46px; height:46px; border-radius:14px; display:grid; place-items:center; background:#fbeee9; color:var(--xr); margin-bottom:6px; }
+    .bb-opt.on .bb-ic { background:var(--xr); color:#fff; }
+    .bb-opt h4 { font-size:.95rem; line-height:1.25; }
+    .bb-opt p { font-size:.8rem; color:var(--muted); flex:1; }
+    .bb-price { font-family:"Fraunces", Georgia, serif; font-size:.95rem; }
+    .bb-act { display:flex; align-items:center; gap:10px; margin-top:6px; flex-wrap:wrap; }
+    .bb-pick { border:0; font:inherit; font-weight:800; font-size:.82rem; padding:7px 16px; border-radius:999px; cursor:pointer; background:#fbe6e6; color:var(--xr); transition:background .2s ease, color .2s ease; }
+    .bb-pick[aria-pressed="true"] { background:var(--xr); color:#fff; }
+    .bb-pick:focus-visible, .bb-tabs button:focus-visible { outline:3px solid #f2c6cf; outline-offset:2px; }
+    .bb-view { font-size:.78rem; font-weight:800; color:var(--muted); }
+    .bb-view:hover { color:var(--xr); }
 
+    .bb-cart { position:sticky; top:16px; background:#fff; border-radius:26px; padding:22px; box-shadow:0 18px 40px rgba(163,38,58,.12); }
+    .bb-cart h3 { font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.4rem; }
+    .bb-cart .sub { font-size:.82rem; color:var(--muted); margin-bottom:12px; }
+    .bb-cart ul { list-style:none; padding:0; margin:0 0 12px; max-height:46vh; overflow:auto; }
+    .bb-cart li { display:flex; justify-content:space-between; gap:10px; font-size:.86rem; padding:7px 0; border-bottom:1px dashed #f0e0d8; }
+    .bb-cart li span:last-child { color:var(--muted); white-space:nowrap; }
+    .bb-cart .empty { color:var(--muted); font-size:.86rem; padding:8px 0 14px; }
+    .bb-sum { display:flex; justify-content:space-between; font-weight:800; margin-bottom:14px; }
+    .bb-sum b { font-family:"Fraunces", Georgia, serif; color:var(--xr); font-size:1.1rem; }
+    .bb-go { display:block; text-align:center; width:100%; }
+    .bb-go.off { pointer-events:none; opacity:.45; }
+    .bb-clear { display:block; margin:10px auto 0; border:0; background:none; font:inherit; font-size:.8rem; font-weight:700; color:var(--muted); text-decoration:underline; cursor:pointer; }
+    .bb-cart .fine { font-size:.72rem; color:var(--muted); margin-top:10px; text-align:center; }
+    .bb-bar { display:none; }
+
+    .bf { padding:50px 0 20px; }
+    .bf .section-title, .bf .section-intro { text-align:center; }
+    .bf-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .bf-item { background:#fff; border-radius:20px; padding:18px; text-decoration:none; box-shadow:0 8px 24px rgba(47,42,40,.06); transition:transform .2s ease; }
+    .bf-item:hover { transform:translateY(-3px); }
+    .bf-item b { display:block; font-family:"Fraunces", Georgia, serif; font-weight:500; font-size:1.05rem; }
+    .bf-item span { font-size:.85rem; color:var(--muted); }
+    .bm { text-align:center; padding:26px 20px 70px; }
+    .bm p { color:var(--muted); margin-bottom:14px; }
+    .bm .btn { margin:4px; }
+
+    @media (max-width:980px){ .bi-grid, .bs-grid { grid-template-columns:1fr 1fr; } .bf-grid { grid-template-columns:1fr 1fr; } }
     @media (max-width:860px){
-      .by-hero { grid-template-columns:1fr; gap:30px; text-align:center; padding-top:44px; }
-      .by-hero > div > p { margin:0 auto; }
-      .by-chips { justify-content:center; }
-      .by-recipe { max-width:420px; margin:0 auto; text-align:left; transform:none; animation:none; }
-      .by-basket { margin:10px 6px; border-radius:28px; padding:44px 0; }
-      .by-grid { grid-template-columns:1fr; gap:26px; }
-      .by-flip .by-photo { order:0; }
-      .by-photo { position:static; max-width:420px; margin:0 auto; width:100%; }
-      .by-fins { grid-template-columns:1fr 1fr; }
+      .bh { grid-template-columns:1fr; text-align:center; gap:28px; padding-top:44px; }
+      .bh > div > p { margin:0 auto; } .bh-chips { justify-content:center; }
+      .bh-how { max-width:420px; margin:0 auto; text-align:left; transform:none; animation:none; }
+      .bb-sec { margin:10px 6px; border-radius:28px; padding:40px 0 90px; }
+      .bb-layout { grid-template-columns:1fr; }
+      .bb-cart { position:static; }
+      .bb-bar { display:flex; position:fixed; left:12px; right:12px; bottom:12px; z-index:20; background:#fff; border-radius:999px; padding:8px 8px 8px 20px; align-items:center; justify-content:space-between; gap:10px; box-shadow:0 12px 30px rgba(47,42,40,.22); transform:translateY(140%); transition:transform .3s ease; }
+      .bb-bar.show { transform:none; }
+      .bb-bar span { font-size:.88rem; font-weight:700; } .bb-bar b { color:var(--xr); }
+      .bb-bar a { background:var(--brand-gradient); color:#fff; font-weight:800; font-size:.85rem; text-decoration:none; padding:9px 16px; border-radius:999px; white-space:nowrap; }
     }
-    @media (max-width:520px){
-      .by-list li { flex-wrap:wrap; gap:10px 12px; }
-      .by-t { flex-basis:calc(100% - 40px); }
-      .by-price { margin-left:38px; margin-right:auto; }
-      .by-fins { grid-template-columns:1fr; }
+    @media (max-width:560px){
+      .bi-grid, .bs-grid { grid-template-columns:1fr; max-width:400px; margin:0 auto; }
+      .bb-step { padding:16px 12px; }
+      .bb-opts { grid-template-columns:1fr 1fr; gap:10px; }
+      .bb-opt { padding:12px 10px; }
+      .bb-tabs button { padding:10px 20px; }
+      .bf-grid { grid-template-columns:1fr; }
     }
   </style>
 </head>
@@ -114,303 +166,1100 @@
 </header>
 
 <main>
-  <div class="wrap by-hero reveal">
+  <div class="wrap bh reveal">
     <div>
-      <span class="pill">DIY Christmas gift baskets</span>
-      <h1>Build your own<br><em>Christmas basket</em></h1>
-      <p>Ready-made baskets are lovely, but the ones you put together yourself feel personal. Here is exactly what to put inside, for her, for him and for your girls. Tick what you want, skip what you don't, and shop each piece on Amazon.</p>
-      <div class="by-chips">
-        <a href="#mug-basket-for-her">Mug basket for her</a>
-        <a href="#cozy-night-basket">Cozy night basket</a>
-        <a href="#santa-mug-baskets">Santa mugs for your girls</a>
-        <a href="#basket-for-him">Basket for him</a>
-        <a href="#finishing-touches">Finishing touches</a>
+      <span class="pill">DIY gift baskets</span>
+      <h1>Build your own<br><em>gift basket</em></h1>
+      <p>For Christmas, birthdays or just because. Start from one of our color-matched sets, or build it yourself: pick a basket, then pajamas, slippers, a blanket, a scent and a few sweet extras. Your basket fills up as you go, and you can add everything to your Amazon cart at once.</p>
+      <div class="bh-chips">
+        <a href="#sets">Sets picked by us</a>
+        <a href="#builder" data-tab="her">Build one for her</a>
+        <a href="#builder" data-tab="him">Build one for him</a>
       </div>
     </div>
-    <div class="by-recipe">
-      <h2>The basket formula</h2>
+    <div class="bh-how">
+      <h2>How it works</h2>
       <ol>
-        <li><div><b>Pick a base</b><span>A basket, a box or a big holiday mug.</span></div></li>
-        <li><div><b>Add something cozy</b><span>Socks, a throw or a candle.</span></div></li>
-        <li><div><b>Add a treat for her (or him)</b><span>Beauty, grooming or a little tech.</span></div></li>
-        <li><div><b>Something sweet</b><span>Chocolate, candy canes or snacks.</span></div></li>
-        <li><div><b>Finish it</b><span>Crinkle paper, a big bow and a tag.</span></div></li>
+        <li><div><b>Choose a color story</b><span>Red and white, green and beige, icy blue, blush pink or chocolate brown.</span></div></li>
+        <li><div><b>Pick one of each</b><span>Every step has a few favorites to choose from.</span></div></li>
+        <li><div><b>Watch it fill up</b><span>Your basket and the estimated total update as you pick.</span></div></li>
+        <li><div><b>Add it all to your cart</b><span>One click sends everything to Amazon.</span></div></li>
+        <li><div><b>Wrap it</b><span>Crinkle paper, a big bow and a tag. Done.</span></div></li>
       </ol>
     </div>
   </div>
 
-  <section id="mug-basket-for-her" class="by-basket" style="--acc:#a3263a;--acc-soft:#fbe6e6">
-    <div class="wrap by-grid">
-      <figure class="by-photo reveal">
-        <img src="../assets/img/basket-mug-for-her.jpg" alt="Holly Christmas mug filled with cozy socks, a lip gloss, a hand sanitizer mist and chocolate truffles" loading="lazy" onerror="this.parentNode.classList.add('by-noimg')">
-        <div class="by-ph"><span>Agora</span><strong>The Christmas mug basket<br><em>for her</em></strong></div>
-        <figcaption>Basket styled with AI. Every item on the list is a real Amazon find.</figcaption>
-      </figure>
-      <div class="by-list reveal">
-        <span class="by-kind">For her · Under $60</span>
-        <h2>The Christmas mug basket<br><em>for her</em></h2>
-        <p class="by-intro">A pretty holiday mug filled to the top with little things she will actually use. Small, sweet and so easy to wrap.</p>
-        <ol>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="12" data-hi="22" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">The base</span><h4>Holly Christmas Mug</h4><p>White ceramic with holly and berries. The mug is the basket.</p></div>
-            <span class="by-price">$12&ndash;22</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-holly-christmas-mug" data-goatcounter-title="Holly Christmas Mug (build your basket)" href="https://www.amazon.com/s?k=holly+christmas+mug+ceramic+large&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="8" data-hi="16" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Cozy</span><h4>Knit Christmas Socks</h4><p>Cream and red, rolled up and tied with a bow.</p></div>
-            <span class="by-price">$8&ndash;16</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-knit-christmas-socks" data-goatcounter-title="Knit Christmas Socks (build your basket)" href="https://www.amazon.com/s?k=womens+christmas+knit+socks+cream+red&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="5" data-hi="12" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Beauty</span><h4>Shimmer Lip Gloss</h4><p>A soft pink shine for every holiday party.</p></div>
-            <span class="by-price">$5&ndash;12</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-shimmer-lip-gloss" data-goatcounter-title="Shimmer Lip Gloss (build your basket)" href="https://www.amazon.com/s?k=shimmer+lip+gloss+pink&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="9" data-hi="15" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Practical</span><h4>Hydrating Hand Sanitizer Mist</h4><p>The pocket mist everyone wants this year.</p></div>
-            <span class="by-price">$9&ndash;15</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-hydrating-hand-sanitizer-mist" data-goatcounter-title="Hydrating Hand Sanitizer Mist (build your basket)" href="https://www.amazon.com/s?k=hydrating+hand+sanitizer+mist&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="5" data-hi="15" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Sweet</span><h4>Lindt Lindor Truffles</h4><p>Red foil truffles tucked between the gifts.</p></div>
-            <span class="by-price">$5&ndash;15</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-lindt-lindor-truffles" data-goatcounter-title="Lindt Lindor Truffles (build your basket)" href="https://www.amazon.com/dp/B00UXI3PEM?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="6" data-hi="10" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Finishing touch</span><h4>Burgundy Velvet Ribbon</h4><p>One big bow on the handle makes it look luxe.</p></div>
-            <span class="by-price">$6&ndash;10</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-mug-basket-for-her-burgundy-velvet-ribbon" data-goatcounter-title="Burgundy Velvet Ribbon (build your basket)" href="https://www.amazon.com/s?k=burgundy+velvet+ribbon+1+inch&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-        </ol>
-        <p class="by-total" aria-live="polite">Your basket: <b class="n"></b> items &middot; about <b class="r"></b></p>
+  <section id="sets" class="bi">
+    <div class="wrap">
+      <h2 class="section-title reveal">Sets picked by us</h2>
+      <p class="section-intro reveal">Every set is color matched, so the whole basket looks beautiful together. Add it all to your cart, or customize it.</p>
+      <div class="bs-filter reveal" role="group" aria-label="Filter by occasion">
+        <button type="button" data-occ="all" aria-pressed="true">All</button>
+        <button type="button" data-occ="christmas" aria-pressed="false">Christmas</button>
+        <button type="button" data-occ="birthday" aria-pressed="false">Birthday</button>
+        <button type="button" data-occ="winter" aria-pressed="false">Winter</button>
+      </div>
+      <div class="bi-grid bs-grid">
+      <article class="bs-card reveal" data-occ="christmas" style="--acc:#b3263a">
+        <figure class="bi-photo">
+          <img src="../assets/img/set-red-white.jpg" alt="Red &amp; White gift basket set picked by Agora" loading="lazy" onerror="this.parentNode.classList.add('bi-noimg')">
+          <div class="bi-ph"><span>Agora</span><strong>The Red &amp; White<br><em>basket</em></strong></div>
+        </figure>
+        <div class="bi-body">
+          <div class="bs-top"><span class="bs-dots"><i style="background:#b3263a"></i><i style="background:#f6f2ec"></i><i style="background:#c9a15a"></i></span><span class="bs-occ">Christmas</span></div>
+          <h3>The Red &amp; White <em>basket</em></h3>
+          <p>Plaid pajamas, a red throw, candy apple mist and a gold-handled mug. Classic Christmas.</p>
+          <ul class="bs-items"><li><a data-goatcounter-click="amazon-set-red-white-rope-bow" data-goatcounter-title="White Rope Basket with Bow (red-white set)" href="https://www.amazon.com/dp/B0FGX26GRL?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">White Rope Basket with Bow</a><span>$15&ndash;25</span></li><li><a data-goatcounter-click="amazon-set-red-white-gap-flannel" data-goatcounter-title="Red Plaid Flannel PJ Set (red-white set)" href="https://www.amazon.com/dp/B0DJDSLBJ9?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Red Plaid Flannel PJ Set</a><span>$30&ndash;45</span></li><li><a data-goatcounter-click="amazon-set-red-white-plaid-sherpa" data-goatcounter-title="Red Plaid Sherpa Throw (red-white set)" href="https://www.amazon.com/dp/B08M9RHZCK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Red Plaid Sherpa Throw</a><span>$25&ndash;35</span></li><li><a data-goatcounter-click="amazon-set-red-white-candy-apple" data-goatcounter-title="Winter Candy Apple Mist (red-white set)" href="https://www.amazon.com/dp/B0056QI90Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Winter Candy Apple Mist</a><span>$15&ndash;30</span></li><li><a data-goatcounter-click="amazon-set-red-white-yc-cinnamon" data-goatcounter-title="Yankee Candle Cinnamon (red-white set)" href="https://www.amazon.com/dp/B001L2MD2E?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Yankee Candle Cinnamon</a><span>$20&ndash;30</span></li><li><a data-goatcounter-click="amazon-set-red-white-snowflake" data-goatcounter-title="Snowflake Mug with Gold Handle (red-white set)" href="https://www.amazon.com/dp/B0FPPH2753?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Snowflake Mug with Gold Handle</a><span>$15&ndash;25</span></li><li><a data-goatcounter-click="amazon-set-red-white-red-socks" data-goatcounter-title="Fluffy Red Socks (red-white set)" href="https://www.amazon.com/dp/B0HCZKSBZK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Fluffy Red Socks</a><span>$8&ndash;15</span></li><li><a data-goatcounter-click="amazon-set-red-white-scrunchies" data-goatcounter-title="Red Velvet Scrunchies (red-white set)" href="https://www.amazon.com/dp/B0BLVTZ5GZ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Red Velvet Scrunchies</a><span>$8&ndash;12</span></li><li><a data-goatcounter-click="amazon-set-red-white-lindor" data-goatcounter-title="Lindt Lindor Truffles (red-white set)" href="https://www.amazon.com/dp/B00UXI3PEM?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Lindt Lindor Truffles</a><span>$5&ndash;15</span></li></ul>
+          <div class="bs-total"><span>9 items</span><b>about $141&ndash;232</b></div>
+          <div class="bs-act">
+            <a class="btn bs-cart" data-goatcounter-click="amazon-set-red-white-cart" data-goatcounter-title="Add red-white set to cart" href="https://www.amazon.com/gp/aws/cart/add.html?AssociateTag=cesiagarciasa-20&amp;ASIN.1=B0FGX26GRL&amp;Quantity.1=1&amp;ASIN.2=B0DJDSLBJ9&amp;Quantity.2=1&amp;ASIN.3=B08M9RHZCK&amp;Quantity.3=1&amp;ASIN.4=B0056QI90Q&amp;Quantity.4=1&amp;ASIN.5=B001L2MD2E&amp;Quantity.5=1&amp;ASIN.6=B0FPPH2753&amp;Quantity.6=1&amp;ASIN.7=B0HCZKSBZK&amp;Quantity.7=1&amp;ASIN.8=B0BLVTZ5GZ&amp;Quantity.8=1&amp;ASIN.9=B00UXI3PEM&amp;Quantity.9=1" rel="sponsored nofollow noopener" target="_blank">Add set to Amazon cart</a>
+            <button type="button" class="bi-go" data-who="her" data-sel="basket:rope-bow,pajamas:gap-flannel,blanket:plaid-sherpa,scent:candy-apple,candle:yc-cinnamon,mug:snowflake,extras:red-socks,extras:scrunchies,extras:lindor">Customize it</button>
+          </div>
+        </div>
+      </article>
+      <article class="bs-card reveal" data-occ="christmas winter" style="--acc:#3f6b4f">
+        <figure class="bi-photo">
+          <img src="../assets/img/set-green-beige.jpg" alt="Green &amp; Beige gift basket set picked by Agora" loading="lazy" onerror="this.parentNode.classList.add('bi-noimg')">
+          <div class="bi-ph"><span>Agora</span><strong>The Green &amp; Beige<br><em>basket</em></strong></div>
+        </figure>
+        <div class="bi-body">
+          <div class="bs-top"><span class="bs-dots"><i style="background:#3f6b4f"></i><i style="background:#a3b69c"></i><i style="background:#ecdfca"></i></span><span class="bs-occ">Christmas</span></div>
+          <h3>The Green &amp; Beige <em>basket</em></h3>
+          <p>Sage and forest green with natural wicker and gold. Calm, elegant, a little bit forest.</p>
+          <ul class="bs-items"><li><a data-goatcounter-click="amazon-set-green-beige-wicker" data-goatcounter-title="Wicker Basket with Handle (green-beige set)" href="https://www.amazon.com/dp/B0922JTTRF?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Wicker Basket with Handle</a><span>$20&ndash;35</span></li><li><a data-goatcounter-click="amazon-set-green-beige-sage" data-goatcounter-title="Sage Green Sherpa Throw (green-beige set)" href="https://www.amazon.com/dp/B0H97P5LYK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Sage Green Sherpa Throw</a><span>$20&ndash;30</span></li><li><a data-goatcounter-click="amazon-set-green-beige-balsam" data-goatcounter-title="Balsam Fir Candle, Green Jar (green-beige set)" href="https://www.amazon.com/dp/B002YX0G4Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Balsam Fir Candle, Green Jar</a><span>$20&ndash;30</span></li><li><a data-goatcounter-click="amazon-set-green-beige-green-box" data-goatcounter-title="Green Christmas Gift Box (green-beige set)" href="https://www.amazon.com/dp/B0HJLRVTZN?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Green Christmas Gift Box</a><span>$25&ndash;40</span></li><li><a data-goatcounter-click="amazon-set-green-beige-green-scrunchies" data-goatcounter-title="Green Velvet Scrunchies (green-beige set)" href="https://www.amazon.com/dp/B08KZHSFGP?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Green Velvet Scrunchies</a><span>$6&ndash;10</span></li><li><a data-goatcounter-click="amazon-set-green-beige-ferrero" data-goatcounter-title="Ferrero Collection, 24 ct (green-beige set)" href="https://www.amazon.com/dp/B01BDI89SW?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Ferrero Collection, 24 ct</a><span>$12&ndash;18</span></li></ul>
+          <div class="bs-total"><span>6 items</span><b>about $103&ndash;163</b></div>
+          <div class="bs-act">
+            <a class="btn bs-cart" data-goatcounter-click="amazon-set-green-beige-cart" data-goatcounter-title="Add green-beige set to cart" href="https://www.amazon.com/gp/aws/cart/add.html?AssociateTag=cesiagarciasa-20&amp;ASIN.1=B0922JTTRF&amp;Quantity.1=1&amp;ASIN.2=B0H97P5LYK&amp;Quantity.2=1&amp;ASIN.3=B002YX0G4Q&amp;Quantity.3=1&amp;ASIN.4=B0HJLRVTZN&amp;Quantity.4=1&amp;ASIN.5=B08KZHSFGP&amp;Quantity.5=1&amp;ASIN.6=B01BDI89SW&amp;Quantity.6=1" rel="sponsored nofollow noopener" target="_blank">Add set to Amazon cart</a>
+            <button type="button" class="bi-go" data-who="her" data-sel="basket:wicker,blanket:sage,candle:balsam,extras:green-box,extras:green-scrunchies,extras:ferrero">Customize it</button>
+          </div>
+        </div>
+      </article>
+      <article class="bs-card reveal" data-occ="winter christmas birthday" style="--acc:#5f86ad">
+        <figure class="bi-photo">
+          <img src="../assets/img/set-icy-blue.jpg" alt="Icy Blue gift basket set picked by Agora" loading="lazy" onerror="this.parentNode.classList.add('bi-noimg')">
+          <div class="bi-ph"><span>Agora</span><strong>The Icy Blue<br><em>basket</em></strong></div>
+        </figure>
+        <div class="bi-body">
+          <div class="bs-top"><span class="bs-dots"><i style="background:#9db8d3"></i><i style="background:#f6f2ec"></i><i style="background:#c0c7cf"></i></span><span class="bs-occ">Winter</span></div>
+          <h3>The Icy Blue <em>basket</em></h3>
+          <p>Dusty blue, snow white and silver. A winter wonderland in a basket.</p>
+          <ul class="bs-items"><li><a data-goatcounter-click="amazon-set-icy-blue-rope-ribbon" data-goatcounter-title="Rope Basket with Bag and Ribbon (icy-blue set)" href="https://www.amazon.com/dp/B0FHJ4MWPJ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Rope Basket with Bag and Ribbon</a><span>$15&ndash;25</span></li><li><a data-goatcounter-click="amazon-set-icy-blue-dusty-blue" data-goatcounter-title="Dusty Blue Sherpa Throw (icy-blue set)" href="https://www.amazon.com/dp/B06XCNQW2Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Dusty Blue Sherpa Throw</a><span>$30&ndash;45</span></li><li><a data-goatcounter-click="amazon-set-icy-blue-blue-snowflake" data-goatcounter-title="Blue Snowflake Mug (icy-blue set)" href="https://www.amazon.com/dp/B0FWPJZF7L?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Blue Snowflake Mug</a><span>$12&ndash;20</span></li><li><a data-goatcounter-click="amazon-set-icy-blue-blue-socks" data-goatcounter-title="Blue Snowflake Fuzzy Socks (icy-blue set)" href="https://www.amazon.com/dp/B01FMWBTOQ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Blue Snowflake Fuzzy Socks</a><span>$12&ndash;18</span></li><li><a data-goatcounter-click="amazon-set-icy-blue-lindor-white" data-goatcounter-title="Lindor White Chocolate Truffles (icy-blue set)" href="https://www.amazon.com/dp/B01IVNQO7A?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Lindor White Chocolate Truffles</a><span>$8&ndash;14</span></li></ul>
+          <div class="bs-total"><span>5 items</span><b>about $77&ndash;122</b></div>
+          <div class="bs-act">
+            <a class="btn bs-cart" data-goatcounter-click="amazon-set-icy-blue-cart" data-goatcounter-title="Add icy-blue set to cart" href="https://www.amazon.com/gp/aws/cart/add.html?AssociateTag=cesiagarciasa-20&amp;ASIN.1=B0FHJ4MWPJ&amp;Quantity.1=1&amp;ASIN.2=B06XCNQW2Q&amp;Quantity.2=1&amp;ASIN.3=B0FWPJZF7L&amp;Quantity.3=1&amp;ASIN.4=B01FMWBTOQ&amp;Quantity.4=1&amp;ASIN.5=B01IVNQO7A&amp;Quantity.5=1" rel="sponsored nofollow noopener" target="_blank">Add set to Amazon cart</a>
+            <button type="button" class="bi-go" data-who="her" data-sel="basket:rope-ribbon,blanket:dusty-blue,mug:blue-snowflake,extras:blue-socks,extras:lindor-white">Customize it</button>
+          </div>
+        </div>
+      </article>
+      <article class="bs-card reveal" data-occ="birthday" style="--acc:#d24f6c">
+        <figure class="bi-photo">
+          <img src="../assets/img/set-blush-pink.jpg" alt="Blush Pink gift basket set picked by Agora" loading="lazy" onerror="this.parentNode.classList.add('bi-noimg')">
+          <div class="bi-ph"><span>Agora</span><strong>The Blush Pink<br><em>basket</em></strong></div>
+        </figure>
+        <div class="bi-body">
+          <div class="bs-top"><span class="bs-dots"><i style="background:#f2b8c6"></i><i style="background:#f6f2ec"></i><i style="background:#d97d96"></i></span><span class="bs-occ">Birthday</span></div>
+          <h3>The Blush Pink <em>basket</em></h3>
+          <p>Pink satin pajamas, fluffy slippers, a bow mug and her new favorite tumbler.</p>
+          <ul class="bs-items"><li><a data-goatcounter-click="amazon-set-blush-pink-rope-bow" data-goatcounter-title="White Rope Basket with Bow (blush-pink set)" href="https://www.amazon.com/dp/B0FGX26GRL?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">White Rope Basket with Bow</a><span>$15&ndash;25</span></li><li><a data-goatcounter-click="amazon-set-blush-pink-pink-satin" data-goatcounter-title="Pink Satin Shorts Set (blush-pink set)" href="https://www.amazon.com/dp/B0CGMX5WGW?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Pink Satin Shorts Set</a><span>$35&ndash;50</span></li><li><a data-goatcounter-click="amazon-set-blush-pink-pink-fuzzy" data-goatcounter-title="Pink Fuzzy Slippers (blush-pink set)" href="https://www.amazon.com/dp/B0D47LV462?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Pink Fuzzy Slippers</a><span>$15&ndash;25</span></li><li><a data-goatcounter-click="amazon-set-blush-pink-pink-bow" data-goatcounter-title="Pink Bow Mug (blush-pink set)" href="https://www.amazon.com/dp/B0DFW27SJZ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Pink Bow Mug</a><span>$15&ndash;22</span></li><li><a data-goatcounter-click="amazon-set-blush-pink-touchland" data-goatcounter-title="Touchland Hand Mist Trio (blush-pink set)" href="https://www.amazon.com/dp/B0G162DRXS?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Touchland Hand Mist Trio</a><span>$25&ndash;32</span></li><li><a data-goatcounter-click="amazon-set-blush-pink-laneige" data-goatcounter-title="LANEIGE Lip Sleeping Mask (blush-pink set)" href="https://www.amazon.com/dp/B07XXPHQZK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">LANEIGE Lip Sleeping Mask</a><span>$15&ndash;24</span></li><li><a data-goatcounter-click="amazon-set-blush-pink-vaseline" data-goatcounter-title="Vaseline Rosy Lips (blush-pink set)" href="https://www.amazon.com/dp/B0BBWCZLYY?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Vaseline Rosy Lips</a><span>$5&ndash;10</span></li><li><a data-goatcounter-click="amazon-set-blush-pink-stanley-rose" data-goatcounter-title="Stanley Quencher, Rose Quartz (blush-pink set)" href="https://www.amazon.com/dp/B0BD6XRYK8?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Stanley Quencher, Rose Quartz</a><span>$35&ndash;45</span></li></ul>
+          <div class="bs-total"><span>8 items</span><b>about $160&ndash;233</b></div>
+          <div class="bs-act">
+            <a class="btn bs-cart" data-goatcounter-click="amazon-set-blush-pink-cart" data-goatcounter-title="Add blush-pink set to cart" href="https://www.amazon.com/gp/aws/cart/add.html?AssociateTag=cesiagarciasa-20&amp;ASIN.1=B0FGX26GRL&amp;Quantity.1=1&amp;ASIN.2=B0CGMX5WGW&amp;Quantity.2=1&amp;ASIN.3=B0D47LV462&amp;Quantity.3=1&amp;ASIN.4=B0DFW27SJZ&amp;Quantity.4=1&amp;ASIN.5=B0G162DRXS&amp;Quantity.5=1&amp;ASIN.6=B07XXPHQZK&amp;Quantity.6=1&amp;ASIN.7=B0BBWCZLYY&amp;Quantity.7=1&amp;ASIN.8=B0BD6XRYK8&amp;Quantity.8=1" rel="sponsored nofollow noopener" target="_blank">Add set to Amazon cart</a>
+            <button type="button" class="bi-go" data-who="her" data-sel="basket:rope-bow,pajamas:pink-satin,slippers:pink-fuzzy,mug:pink-bow,beauty:touchland,beauty:laneige,beauty:vaseline,extras:stanley-rose">Customize it</button>
+          </div>
+        </div>
+      </article>
+      <article class="bs-card reveal" data-occ="christmas birthday winter" style="--acc:#6b4a35">
+        <figure class="bi-photo">
+          <img src="../assets/img/set-chocolate-him.jpg" alt="Chocolate Brown gift basket set picked by Agora" loading="lazy" onerror="this.parentNode.classList.add('bi-noimg')">
+          <div class="bi-ph"><span>Agora</span><strong>The Chocolate Brown<br><em>basket</em></strong></div>
+        </figure>
+        <div class="bi-body">
+          <div class="bs-top"><span class="bs-dots"><i style="background:#6b4a35"></i><i style="background:#ecdfca"></i><i style="background:#2b2b2b"></i></span><span class="bs-occ">For him</span></div>
+          <h3>The Chocolate Brown <em>basket</em></h3>
+          <p>Brown, cream and black: a beanie, flannel pants, moccasins and his favorite snacks.</p>
+          <ul class="bs-items"><li><a data-goatcounter-click="amazon-set-chocolate-wicker" data-goatcounter-title="Wicker Basket with Handle (chocolate set)" href="https://www.amazon.com/dp/B0922JTTRF?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Wicker Basket with Handle</a><span>$20&ndash;35</span></li><li><a data-goatcounter-click="amazon-set-chocolate-brown-plaid" data-goatcounter-title="Black and Brown Plaid Pants (chocolate set)" href="https://www.amazon.com/dp/B0DJQ2N57K?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Black and Brown Plaid Pants</a><span>$18&ndash;28</span></li><li><a data-goatcounter-click="amazon-set-chocolate-moc" data-goatcounter-title="Fuzzy Moccasin Slippers (chocolate set)" href="https://www.amazon.com/dp/B07S1TVX9P?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Fuzzy Moccasin Slippers</a><span>$20&ndash;35</span></li><li><a data-goatcounter-click="amazon-set-chocolate-carhartt-brown" data-goatcounter-title="Carhartt Cuffed Beanie, Brown (chocolate set)" href="https://www.amazon.com/dp/B0CPTH88BL?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Carhartt Cuffed Beanie, Brown</a><span>$15&ndash;25</span></li><li><a data-goatcounter-click="amazon-set-chocolate-jerky" data-goatcounter-title="Jack Link&#x27;s Beef Jerky, 20 Pack (chocolate set)" href="https://www.amazon.com/dp/B07NR7694X?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Jack Link&#x27;s Beef Jerky, 20 Pack</a><span>$20&ndash;30</span></li><li><a data-goatcounter-click="amazon-set-chocolate-rocher" data-goatcounter-title="Ferrero Rocher, 24 ct (chocolate set)" href="https://www.amazon.com/dp/B002Y1Z80U?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Ferrero Rocher, 24 ct</a><span>$12&ndash;18</span></li></ul>
+          <div class="bs-total"><span>6 items</span><b>about $105&ndash;171</b></div>
+          <div class="bs-act">
+            <a class="btn bs-cart" data-goatcounter-click="amazon-set-chocolate-cart" data-goatcounter-title="Add chocolate set to cart" href="https://www.amazon.com/gp/aws/cart/add.html?AssociateTag=cesiagarciasa-20&amp;ASIN.1=B0922JTTRF&amp;Quantity.1=1&amp;ASIN.2=B0DJQ2N57K&amp;Quantity.2=1&amp;ASIN.3=B07S1TVX9P&amp;Quantity.3=1&amp;ASIN.4=B0CPTH88BL&amp;Quantity.4=1&amp;ASIN.5=B07NR7694X&amp;Quantity.5=1&amp;ASIN.6=B002Y1Z80U&amp;Quantity.6=1" rel="sponsored nofollow noopener" target="_blank">Add set to Amazon cart</a>
+            <button type="button" class="bi-go" data-who="him" data-sel="basket:wicker,pajamas:brown-plaid,slippers:moc,beanie:carhartt-brown,snacks:jerky,snacks:rocher">Customize it</button>
+          </div>
+        </div>
+      </article>
       </div>
     </div>
   </section>
 
-  <section id="cozy-night-basket" class="by-basket by-flip" style="--acc:#b0674f;--acc-soft:#f8ebe3">
-    <div class="wrap by-grid">
-      <figure class="by-photo reveal">
-        <img src="../assets/img/basket-cozy-night.jpg" alt="Wicker basket with a faux fur throw, a candle, mini perfumes, a hand cream set, velvet scrunchies and fuzzy socks" loading="lazy" onerror="this.parentNode.classList.add('by-noimg')">
-        <div class="by-ph"><span>Agora</span><strong>The cozy night basket<br><em>for her</em></strong></div>
-        <figcaption>Basket styled with AI. Every item on the list is a real Amazon find.</figcaption>
-      </figure>
-      <div class="by-list reveal">
-        <span class="by-kind">For her · The big one</span>
-        <h2>The cozy night basket<br><em>for her</em></h2>
-        <p class="by-intro">Everything she needs for a slow winter evening: a soft throw, a candle, a little perfume and her favorite hand cream.</p>
-        <ol>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="35" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">The base</span><h4>Wicker Basket with Handle</h4><p>A classic basket with a soft cream liner.</p></div>
-            <span class="by-price">$20&ndash;35</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-wicker-basket-with-handle" data-goatcounter-title="Wicker Basket with Handle (build your basket)" href="https://www.amazon.com/dp/B0922JTTRF?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="15" data-hi="30" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Cozy</span><h4>Fluffy Faux Fur Throw</h4><p>Rolled up, it fills half the basket.</p></div>
-            <span class="by-price">$15&ndash;30</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-fluffy-faux-fur-throw" data-goatcounter-title="Fluffy Faux Fur Throw (build your basket)" href="https://www.amazon.com/dp/B0BPLB81LX?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="30" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Cozy</span><h4>Cinnamon Scented Candle</h4><p>The smell of Christmas in a classic jar.</p></div>
-            <span class="by-price">$20&ndash;30</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-cinnamon-scented-candle" data-goatcounter-title="Cinnamon Scented Candle (build your basket)" href="https://www.amazon.com/dp/B001L2MD2E?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="45" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Beauty</span><h4>Mini Perfume Gift Set</h4><p>A few mini scents so she can find her favorite.</p></div>
-            <span class="by-price">$20&ndash;45</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-mini-perfume-gift-set" data-goatcounter-title="Mini Perfume Gift Set (build your basket)" href="https://www.amazon.com/s?k=mini+perfume+gift+set+for+women&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="35" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Beauty</span><h4>Hand Cream Gift Trio</h4><p>Three minis in a pretty box.</p></div>
-            <span class="by-price">$20&ndash;35</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-hand-cream-gift-trio" data-goatcounter-title="Hand Cream Gift Trio (build your basket)" href="https://www.amazon.com/dp/B0HFNRZ1Q8?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="8" data-hi="12" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Little extra</span><h4>Velvet Scrunchies</h4><p>A small luxe touch she will wear every day.</p></div>
-            <span class="by-price">$8&ndash;12</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-velvet-scrunchies" data-goatcounter-title="Velvet Scrunchies (build your basket)" href="https://www.amazon.com/dp/B0BLVTZ5GZ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="8" data-hi="15" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Cozy</span><h4>Fuzzy Cozy Socks</h4><p>Soft, warm and always a hit.</p></div>
-            <span class="by-price">$8&ndash;15</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-cozy-night-basket-fuzzy-cozy-socks" data-goatcounter-title="Fuzzy Cozy Socks (build your basket)" href="https://www.amazon.com/dp/B08GHNRG5Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-        </ol>
-        <p class="by-total" aria-live="polite">Your basket: <b class="n"></b> items &middot; about <b class="r"></b></p>
+  <section id="builder" class="bb-sec">
+    <div class="wrap">
+      <h2 class="section-title reveal">Build your basket</h2>
+      <p class="section-intro reveal">Pick your favorites in each step. The little color dot helps you keep everything matching.</p>
+      <div class="bb-tabs" role="tablist">
+        <button type="button" role="tab" aria-selected="true" aria-controls="for-her" id="tab-her" data-tab="her">For her</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="for-him" id="tab-him" data-tab="him">For him</button>
+      </div>
+      <div class="bb-layout">
+        <div>
+          <div class="bb-panel" id="for-her" role="tabpanel" aria-labelledby="tab-her" data-who="her">
+      <div class="bb-step reveal" data-step="basket" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">1</span><h3>Pick a basket</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="basket:rope-bow" data-asin="B0FGX26GRL" data-name="White Rope Basket with Bow" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 9H5z"/><path d="M7 10l3-6M17 10l-3-6"/><path d="M8 14v2M12 14v2M16 14v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#f6f2ec" title="white"></span>
+            <h4>White Rope Basket with Bow</h4>
+            <p>Soft cotton rope, organza bow on the handle.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-basket-rope-bow" data-goatcounter-title="White Rope Basket with Bow (build your basket)" href="https://www.amazon.com/dp/B0FGX26GRL?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="basket:wicker" data-asin="B0922JTTRF" data-name="Wicker Basket with Handle" data-lo="20" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 9H5z"/><path d="M7 10l3-6M17 10l-3-6"/><path d="M8 14v2M12 14v2M16 14v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#c9a77c" title="natural"></span>
+            <h4>Wicker Basket with Handle</h4>
+            <p>The classic, with a cream liner.</p>
+            <span class="bb-price">$20&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-basket-wicker" data-goatcounter-title="Wicker Basket with Handle (build your basket)" href="https://www.amazon.com/dp/B0922JTTRF?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="basket:rope-set" data-asin="B0F7PKV334" data-name="Woven Rope Baskets, Set of 3" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 9H5z"/><path d="M7 10l3-6M17 10l-3-6"/><path d="M8 14v2M12 14v2M16 14v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#f6f2ec" title="white"></span>
+            <h4>Woven Rope Baskets, Set of 3</h4>
+            <p>Three sizes, for one big basket or three small ones.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-basket-rope-set" data-goatcounter-title="Woven Rope Baskets, Set of 3 (build your basket)" href="https://www.amazon.com/dp/B0F7PKV334?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="basket:rope-ribbon" data-asin="B0FHJ4MWPJ" data-name="Rope Basket with Bag and Ribbon" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 9H5z"/><path d="M7 10l3-6M17 10l-3-6"/><path d="M8 14v2M12 14v2M16 14v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#f6f2ec" title="white"></span>
+            <h4>Rope Basket with Bag and Ribbon</h4>
+            <p>Comes with the clear wrap bag and ribbon.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-basket-rope-ribbon" data-goatcounter-title="Rope Basket with Bag and Ribbon (build your basket)" href="https://www.amazon.com/dp/B0FHJ4MWPJ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="pajamas" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">2</span><h3>Pick 1 pajamas</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="pajamas:satin-ekouaer" data-asin="B0FL2NQ221" data-name="Satin Christmas PJ Set" data-lo="25" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 3 4-3 4 3-2 4-2-1v12H8V9L6 10 4 6z"/><path d="M12 6v15"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Satin Christmas PJ Set</h4>
+            <p>Short sleeve, button down, holiday print.</p>
+            <span class="bb-price">$25&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-pajamas-satin-ekouaer" data-goatcounter-title="Satin Christmas PJ Set (build your basket)" href="https://www.amazon.com/dp/B0FL2NQ221?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="pajamas:satin-miqil" data-asin="B0FY3CKG5K" data-name="Satin Button-Down Shorts Set" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 3 4-3 4 3-2 4-2-1v12H8V9L6 10 4 6z"/><path d="M12 6v15"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Satin Button-Down Shorts Set</h4>
+            <p>Silky, festive and so giftable.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-pajamas-satin-miqil" data-goatcounter-title="Satin Button-Down Shorts Set (build your basket)" href="https://www.amazon.com/dp/B0FY3CKG5K?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="pajamas:gap-flannel" data-asin="B0DJDSLBJ9" data-name="Red Plaid Flannel PJ Set" data-lo="30" data-hi="45">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 3 4-3 4 3-2 4-2-1v12H8V9L6 10 4 6z"/><path d="M12 6v15"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Red Plaid Flannel PJ Set</h4>
+            <p>Long sleeve, soft and warm.</p>
+            <span class="bb-price">$30&ndash;45</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-pajamas-gap-flannel" data-goatcounter-title="Red Plaid Flannel PJ Set (build your basket)" href="https://www.amazon.com/dp/B0DJDSLBJ9?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="pajamas:plaid-jogger" data-asin="B0G154MRFP" data-name="Plaid Christmas Jogger Set" data-lo="25" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 3 4-3 4 3-2 4-2-1v12H8V9L6 10 4 6z"/><path d="M12 6v15"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Plaid Christmas Jogger Set</h4>
+            <p>Crewneck top and cozy joggers.</p>
+            <span class="bb-price">$25&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-pajamas-plaid-jogger" data-goatcounter-title="Plaid Christmas Jogger Set (build your basket)" href="https://www.amazon.com/dp/B0G154MRFP?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="pajamas:pink-satin" data-asin="B0CGMX5WGW" data-name="Pink Satin Shorts Set" data-lo="35" data-hi="50">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 3 4-3 4 3-2 4-2-1v12H8V9L6 10 4 6z"/><path d="M12 6v15"/></svg></span>
+            <span class="bb-sw" style="--sw:#f2b8c6" title="pink"></span>
+            <h4>Pink Satin Shorts Set</h4>
+            <p>Silky blush pink, perfect for birthdays.</p>
+            <span class="bb-price">$35&ndash;50</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-pajamas-pink-satin" data-goatcounter-title="Pink Satin Shorts Set (build your basket)" href="https://www.amazon.com/dp/B0CGMX5WGW?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="plush" data-max="2">
+        <div class="bb-step-h"><span class="bb-num">3</span><h3>Pick 1 to 2 plushies</h3><span class="bb-hint">Pick up to 2</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="plush:jc-gingerbread" data-asin="B0C7P28KP8" data-name="Jellycat Jolly Gingerbread" data-lo="25" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="12" cy="13" r="7"/><circle cx="10" cy="12" r=".6"/><circle cx="14" cy="12" r=".6"/><path d="M11 15.5c.6.5 1.4.5 2 0"/></svg></span>
+            <span class="bb-sw" style="--sw:#6b4a35" title="brown"></span>
+            <h4>Jellycat Jolly Gingerbread</h4>
+            <p>The viral Christmas plush.</p>
+            <span class="bb-price">$25&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-plush-jc-gingerbread" data-goatcounter-title="Jellycat Jolly Gingerbread (build your basket)" href="https://www.amazon.com/dp/B0C7P28KP8?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="plush:jc-bunny" data-asin="B0C7LLRG8P" data-name="Jellycat Christmas Bunny" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="12" cy="13" r="7"/><circle cx="10" cy="12" r=".6"/><circle cx="14" cy="12" r=".6"/><path d="M11 15.5c.6.5 1.4.5 2 0"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Jellycat Christmas Bunny</h4>
+            <p>Bashful bunny in a tiny scarf.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-plush-jc-bunny" data-goatcounter-title="Jellycat Christmas Bunny (build your basket)" href="https://www.amazon.com/dp/B0C7LLRG8P?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="plush:sq-house" data-asin="B0DJQ5L88M" data-name="Squishmallow Gingerbread House" data-lo="12" data-hi="20">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="12" cy="13" r="7"/><circle cx="10" cy="12" r=".6"/><circle cx="14" cy="12" r=".6"/><path d="M11 15.5c.6.5 1.4.5 2 0"/></svg></span>
+            <span class="bb-sw" style="--sw:#6b4a35" title="brown"></span>
+            <h4>Squishmallow Gingerbread House</h4>
+            <p>Soft, squishy and so cute.</p>
+            <span class="bb-price">$12&ndash;20</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-plush-sq-house" data-goatcounter-title="Squishmallow Gingerbread House (build your basket)" href="https://www.amazon.com/dp/B0DJQ5L88M?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="plush:sq-seal" data-asin="B0DKLB4J75" data-name="Squishmallow Puffer Seal" data-lo="12" data-hi="20">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="12" cy="13" r="7"/><circle cx="10" cy="12" r=".6"/><circle cx="14" cy="12" r=".6"/><path d="M11 15.5c.6.5 1.4.5 2 0"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Squishmallow Puffer Seal</h4>
+            <p>A little seal in a winter puffer.</p>
+            <span class="bb-price">$12&ndash;20</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-plush-sq-seal" data-goatcounter-title="Squishmallow Puffer Seal (build your basket)" href="https://www.amazon.com/dp/B0DKLB4J75?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="slippers" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">4</span><h3>Pick 1 pair of slippers</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="slippers:bow" data-asin="B0H2JCRSD8" data-name="Fuzzy Bow Slippers" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15c0-4 2-8 5-8s4 3 4 6c0 4-2 7-5 7s-4-2-4-5z"/><path d="M5 12c2 1 5 1 7 0"/><path d="M15 9c2-1 5 0 5 4 0 4-2 7-4 7"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Fuzzy Bow Slippers</h4>
+            <p>Fluffy, with a little bow on top.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-slippers-bow" data-goatcounter-title="Fuzzy Bow Slippers (build your basket)" href="https://www.amazon.com/dp/B0H2JCRSD8?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="slippers:open-toe" data-asin="B0HDSJD4V7" data-name="Fluffy Open Toe Slippers" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15c0-4 2-8 5-8s4 3 4 6c0 4-2 7-5 7s-4-2-4-5z"/><path d="M5 12c2 1 5 1 7 0"/><path d="M15 9c2-1 5 0 5 4 0 4-2 7-4 7"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Fluffy Open Toe Slippers</h4>
+            <p>Plush and light, the aesthetic pair.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-slippers-open-toe" data-goatcounter-title="Fluffy Open Toe Slippers (build your basket)" href="https://www.amazon.com/dp/B0HDSJD4V7?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="slippers:memory" data-asin="B0C817H712" data-name="Memory Foam Fuzzy Slippers" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15c0-4 2-8 5-8s4 3 4 6c0 4-2 7-5 7s-4-2-4-5z"/><path d="M5 12c2 1 5 1 7 0"/><path d="M15 9c2-1 5 0 5 4 0 4-2 7-4 7"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Memory Foam Fuzzy Slippers</h4>
+            <p>Cloud-soft with a non-slip sole.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-slippers-memory" data-goatcounter-title="Memory Foam Fuzzy Slippers (build your basket)" href="https://www.amazon.com/dp/B0C817H712?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="slippers:house" data-asin="B0CY2BB68W" data-name="Cute House Slippers" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15c0-4 2-8 5-8s4 3 4 6c0 4-2 7-5 7s-4-2-4-5z"/><path d="M5 12c2 1 5 1 7 0"/><path d="M15 9c2-1 5 0 5 4 0 4-2 7-4 7"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Cute House Slippers</h4>
+            <p>Cozy and simple, for every day.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-slippers-house" data-goatcounter-title="Cute House Slippers (build your basket)" href="https://www.amazon.com/dp/B0CY2BB68W?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="slippers:pink-fuzzy" data-asin="B0D47LV462" data-name="Pink Fuzzy Slippers" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15c0-4 2-8 5-8s4 3 4 6c0 4-2 7-5 7s-4-2-4-5z"/><path d="M5 12c2 1 5 1 7 0"/><path d="M15 9c2-1 5 0 5 4 0 4-2 7-4 7"/></svg></span>
+            <span class="bb-sw" style="--sw:#f2b8c6" title="pink"></span>
+            <h4>Pink Fuzzy Slippers</h4>
+            <p>Soft pink and fluffy.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-slippers-pink-fuzzy" data-goatcounter-title="Pink Fuzzy Slippers (build your basket)" href="https://www.amazon.com/dp/B0D47LV462?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="blanket" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">5</span><h3>Pick 1 blanket</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="blanket:faux-fur" data-asin="B0BPLB81LX" data-name="Fluffy Faux Fur Throw" data-lo="15" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M3 14h18M9 5v14M15 5v14"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Fluffy Faux Fur Throw</h4>
+            <p>The softest throw for the couch.</p>
+            <span class="bb-price">$15&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-blanket-faux-fur" data-goatcounter-title="Fluffy Faux Fur Throw (build your basket)" href="https://www.amazon.com/dp/B0BPLB81LX?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="blanket:plaid-sherpa" data-asin="B08M9RHZCK" data-name="Red Plaid Sherpa Throw" data-lo="25" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M3 14h18M9 5v14M15 5v14"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Red Plaid Sherpa Throw</h4>
+            <p>Reversible buffalo check, very Christmas.</p>
+            <span class="bb-price">$25&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-blanket-plaid-sherpa" data-goatcounter-title="Red Plaid Sherpa Throw (build your basket)" href="https://www.amazon.com/dp/B08M9RHZCK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="blanket:beautex" data-asin="B08CV9SPPT" data-name="Christmas Sherpa Throw" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M3 14h18M9 5v14M15 5v14"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Christmas Sherpa Throw</h4>
+            <p>Super soft red plaid fleece.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-blanket-beautex" data-goatcounter-title="Christmas Sherpa Throw (build your basket)" href="https://www.amazon.com/dp/B08CV9SPPT?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="blanket:wearable" data-asin="B0FGTRB7ZG" data-name="Sherpa Wearable Blanket" data-lo="25" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M3 14h18M9 5v14M15 5v14"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Sherpa Wearable Blanket</h4>
+            <p>A blanket with sleeves and pockets.</p>
+            <span class="bb-price">$25&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-blanket-wearable" data-goatcounter-title="Sherpa Wearable Blanket (build your basket)" href="https://www.amazon.com/dp/B0FGTRB7ZG?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="blanket:sage" data-asin="B0H97P5LYK" data-name="Sage Green Sherpa Throw" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M3 14h18M9 5v14M15 5v14"/></svg></span>
+            <span class="bb-sw" style="--sw:#a3b69c" title="sage"></span>
+            <h4>Sage Green Sherpa Throw</h4>
+            <p>Soft sage, calm and cozy.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-blanket-sage" data-goatcounter-title="Sage Green Sherpa Throw (build your basket)" href="https://www.amazon.com/dp/B0H97P5LYK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="blanket:dusty-blue" data-asin="B06XCNQW2Q" data-name="Dusty Blue Sherpa Throw" data-lo="30" data-hi="45">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M3 14h18M9 5v14M15 5v14"/></svg></span>
+            <span class="bb-sw" style="--sw:#9db8d3" title="blue"></span>
+            <h4>Dusty Blue Sherpa Throw</h4>
+            <p>Embossed plush in a soft winter blue.</p>
+            <span class="bb-price">$30&ndash;45</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-blanket-dusty-blue" data-goatcounter-title="Dusty Blue Sherpa Throw (build your basket)" href="https://www.amazon.com/dp/B06XCNQW2Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="blanket:cream-knit" data-asin="B0CCGTPKPF" data-name="Cream Chunky Knit Throw" data-lo="30" data-hi="45">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M3 14h18M9 5v14M15 5v14"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Cream Chunky Knit Throw</h4>
+            <p>Chunky chenille knit, comes in a bag.</p>
+            <span class="bb-price">$30&ndash;45</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-blanket-cream-knit" data-goatcounter-title="Cream Chunky Knit Throw (build your basket)" href="https://www.amazon.com/dp/B0CCGTPKPF?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="scent" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">6</span><h3>Pick 1 scent</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="scent:candy-apple" data-asin="B0056QI90Q" data-name="Winter Candy Apple Mist" data-lo="15" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="9" width="12" height="12" rx="3"/><path d="M10 9V6h4v3"/><path d="M9 4h6"/><path d="M19 4l2-1M19 6h2"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Winter Candy Apple Mist</h4>
+            <p>The Bath &amp; Body Works holiday classic.</p>
+            <span class="bb-price">$15&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-scent-candy-apple" data-goatcounter-title="Winter Candy Apple Mist (build your basket)" href="https://www.amazon.com/dp/B0056QI90Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="scent:vanilla-noel" data-asin="B00OZN7X2Q" data-name="Vanilla Bean Noel Mist" data-lo="15" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="9" width="12" height="12" rx="3"/><path d="M10 9V6h4v3"/><path d="M9 4h6"/><path d="M19 4l2-1M19 6h2"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Vanilla Bean Noel Mist</h4>
+            <p>Warm vanilla, sugar and Christmas.</p>
+            <span class="bb-price">$15&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-scent-vanilla-noel" data-goatcounter-title="Vanilla Bean Noel Mist (build your basket)" href="https://www.amazon.com/dp/B00OZN7X2Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="scent:mist-trio" data-asin="B0D4QGHK3N" data-name="Holiday Mist Trio Gift Set" data-lo="40" data-hi="60">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="9" width="12" height="12" rx="3"/><path d="M10 9V6h4v3"/><path d="M9 4h6"/><path d="M19 4l2-1M19 6h2"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Holiday Mist Trio Gift Set</h4>
+            <p>Three full-size holiday scents.</p>
+            <span class="bb-price">$40&ndash;60</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-scent-mist-trio" data-goatcounter-title="Holiday Mist Trio Gift Set (build your basket)" href="https://www.amazon.com/dp/B0D4QGHK3N?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="scent:kayali" data-asin="B0FXTT7BHS" data-name="Kayali Mini Perfume Set" data-lo="35" data-hi="70">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="9" width="12" height="12" rx="3"/><path d="M10 9V6h4v3"/><path d="M9 4h6"/><path d="M19 4l2-1M19 6h2"/></svg></span>
+            <span class="bb-sw" style="--sw:#c9a15a" title="gold"></span>
+            <h4>Kayali Mini Perfume Set</h4>
+            <p>Little luxe minis to find her favorite.</p>
+            <span class="bb-price">$35&ndash;70</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-scent-kayali" data-goatcounter-title="Kayali Mini Perfume Set (build your basket)" href="https://www.amazon.com/dp/B0FXTT7BHS?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="beauty" data-max="3">
+        <div class="bb-step-h"><span class="bb-num">7</span><h3>Pick 2 or 3 beauty treats</h3><span class="bb-hint">Pick up to 3</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="beauty:elf-oil" data-asin="B0CMJZ8G6Y" data-name="e.l.f. Glow Reviver Lip Oil" data-lo="8" data-hi="12">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="10" width="6" height="11" rx="1"/><path d="M10 10V6l4-3v7"/><path d="M9 14h6"/></svg></span>
+            <span class="bb-sw" style="--sw:#f2b8c6" title="pink"></span>
+            <h4>e.l.f. Glow Reviver Lip Oil</h4>
+            <p>Tinted, glossy, never sticky.</p>
+            <span class="bb-price">$8&ndash;12</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-beauty-elf-oil" data-goatcounter-title="e.l.f. Glow Reviver Lip Oil (build your basket)" href="https://www.amazon.com/dp/B0CMJZ8G6Y?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="beauty:laneige" data-asin="B07XXPHQZK" data-name="LANEIGE Lip Sleeping Mask" data-lo="15" data-hi="24">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="10" width="6" height="11" rx="1"/><path d="M10 10V6l4-3v7"/><path d="M9 14h6"/></svg></span>
+            <span class="bb-sw" style="--sw:#f2b8c6" title="pink"></span>
+            <h4>LANEIGE Lip Sleeping Mask</h4>
+            <p>The cult berry lip mask.</p>
+            <span class="bb-price">$15&ndash;24</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-beauty-laneige" data-goatcounter-title="LANEIGE Lip Sleeping Mask (build your basket)" href="https://www.amazon.com/dp/B07XXPHQZK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="beauty:vaseline" data-asin="B0BBWCZLYY" data-name="Vaseline Rosy Lips" data-lo="5" data-hi="10">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="10" width="6" height="11" rx="1"/><path d="M10 10V6l4-3v7"/><path d="M9 14h6"/></svg></span>
+            <span class="bb-sw" style="--sw:#f2b8c6" title="pink"></span>
+            <h4>Vaseline Rosy Lips</h4>
+            <p>Two pocket tins of the classic.</p>
+            <span class="bb-price">$5&ndash;10</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-beauty-vaseline" data-goatcounter-title="Vaseline Rosy Lips (build your basket)" href="https://www.amazon.com/dp/B0BBWCZLYY?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="beauty:touchland" data-asin="B0G162DRXS" data-name="Touchland Hand Mist Trio" data-lo="25" data-hi="32">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="10" width="6" height="11" rx="1"/><path d="M10 10V6l4-3v7"/><path d="M9 14h6"/></svg></span>
+            <span class="bb-sw" style="--sw:#f2b8c6" title="pink"></span>
+            <h4>Touchland Hand Mist Trio</h4>
+            <p>The hydrating hand mist everyone wants.</p>
+            <span class="bb-price">$25&ndash;32</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-beauty-touchland" data-goatcounter-title="Touchland Hand Mist Trio (build your basket)" href="https://www.amazon.com/dp/B0G162DRXS?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="beauty:loccitane" data-asin="B0HFNRZ1Q8" data-name="L&#x27;Occitane Hand Cream Trio" data-lo="20" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="10" width="6" height="11" rx="1"/><path d="M10 10V6l4-3v7"/><path d="M9 14h6"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>L&#x27;Occitane Hand Cream Trio</h4>
+            <p>Three minis in a pretty box.</p>
+            <span class="bb-price">$20&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-beauty-loccitane" data-goatcounter-title="L&#x27;Occitane Hand Cream Trio (build your basket)" href="https://www.amazon.com/dp/B0HFNRZ1Q8?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="candle" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">8</span><h3>Pick 1 candle</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="candle:yc-cinnamon" data-asin="B001L2MD2E" data-name="Yankee Candle Cinnamon" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="12" height="11" rx="2"/><path d="M12 10V8"/><path d="M12 3c1.5 1.5 1.5 3 0 4-1.5-1-1.5-2.5 0-4z"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Yankee Candle Cinnamon</h4>
+            <p>The scent of Christmas in a red jar.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-candle-yc-cinnamon" data-goatcounter-title="Yankee Candle Cinnamon (build your basket)" href="https://www.amazon.com/dp/B001L2MD2E?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="candle:yc-minis" data-asin="B09DXZXTXR" data-name="Yankee Candle Christmas Minis" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="12" height="11" rx="2"/><path d="M12 10V8"/><path d="M12 3c1.5 1.5 1.5 3 0 4-1.5-1-1.5-2.5 0-4z"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Yankee Candle Christmas Minis</h4>
+            <p>Balsam, cookie and cinnamon minis.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-candle-yc-minis" data-goatcounter-title="Yankee Candle Christmas Minis (build your basket)" href="https://www.amazon.com/dp/B09DXZXTXR?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="candle:warmer" data-asin="B0DZFGTCLR" data-name="Candle Warmer Lamp" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="12" height="11" rx="2"/><path d="M12 10V8"/><path d="M12 3c1.5 1.5 1.5 3 0 4-1.5-1-1.5-2.5 0-4z"/></svg></span>
+            <span class="bb-sw" style="--sw:#2b2b2b" title="black"></span>
+            <h4>Candle Warmer Lamp</h4>
+            <p>A cozy glow, no flame.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-candle-warmer" data-goatcounter-title="Candle Warmer Lamp (build your basket)" href="https://www.amazon.com/dp/B0DZFGTCLR?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="candle:balsam" data-asin="B002YX0G4Q" data-name="Balsam Fir Candle, Green Jar" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="10" width="12" height="11" rx="2"/><path d="M12 10V8"/><path d="M12 3c1.5 1.5 1.5 3 0 4-1.5-1-1.5-2.5 0-4z"/></svg></span>
+            <span class="bb-sw" style="--sw:#3f6b4f" title="green"></span>
+            <h4>Balsam Fir Candle, Green Jar</h4>
+            <p>Fresh pine in a green apothecary jar.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-candle-balsam" data-goatcounter-title="Balsam Fir Candle, Green Jar (build your basket)" href="https://www.amazon.com/dp/B002YX0G4Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="mug" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">9</span><h3>Pick 1 mug</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="mug:snowflake" data-asin="B0FPPH2753" data-name="Snowflake Mug with Gold Handle" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 10h2a2 2 0 0 1 0 5h-2"/><path d="M8 3v2M12 3v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#f6f2ec" title="white"></span>
+            <h4>Snowflake Mug with Gold Handle</h4>
+            <p>White and gold for her morning coffee.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-mug-snowflake" data-goatcounter-title="Snowflake Mug with Gold Handle (build your basket)" href="https://www.amazon.com/dp/B0FPPH2753?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="mug:snowman" data-asin="B09RTFL9ZW" data-name="Snowman Mug" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 10h2a2 2 0 0 1 0 5h-2"/><path d="M8 3v2M12 3v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#f6f2ec" title="white"></span>
+            <h4>Snowman Mug</h4>
+            <p>A cheerful 16 oz snowman.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-mug-snowman" data-goatcounter-title="Snowman Mug (build your basket)" href="https://www.amazon.com/dp/B09RTFL9ZW?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="mug:rose-cup" data-asin="B09JNRXJD6" data-name="Rose Glass Tea Cup" data-lo="10" data-hi="15">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 10h2a2 2 0 0 1 0 5h-2"/><path d="M8 3v2M12 3v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#f2b8c6" title="pink"></span>
+            <h4>Rose Glass Tea Cup</h4>
+            <p>Delicate glass with an enamel rose.</p>
+            <span class="bb-price">$10&ndash;15</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-mug-rose-cup" data-goatcounter-title="Rose Glass Tea Cup (build your basket)" href="https://www.amazon.com/dp/B09JNRXJD6?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="mug:pink-bow" data-asin="B0DFW27SJZ" data-name="Pink Bow Mug" data-lo="15" data-hi="22">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 10h2a2 2 0 0 1 0 5h-2"/><path d="M8 3v2M12 3v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#f2b8c6" title="pink"></span>
+            <h4>Pink Bow Mug</h4>
+            <p>A coquette mug with a bow handle.</p>
+            <span class="bb-price">$15&ndash;22</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-mug-pink-bow" data-goatcounter-title="Pink Bow Mug (build your basket)" href="https://www.amazon.com/dp/B0DFW27SJZ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="mug:blue-snowflake" data-asin="B0FWPJZF7L" data-name="Blue Snowflake Mug" data-lo="12" data-hi="20">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 10h2a2 2 0 0 1 0 5h-2"/><path d="M8 3v2M12 3v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#9db8d3" title="blue"></span>
+            <h4>Blue Snowflake Mug</h4>
+            <p>White with soft blue snowflakes.</p>
+            <span class="bb-price">$12&ndash;20</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-mug-blue-snowflake" data-goatcounter-title="Blue Snowflake Mug (build your basket)" href="https://www.amazon.com/dp/B0FWPJZF7L?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="extras" data-max="3">
+        <div class="bb-step-h"><span class="bb-num">10</span><h3>Pick 3 little extras</h3><span class="bb-hint">Pick up to 3</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="extras:fuzzy-socks" data-asin="B08GHNRG5Q" data-name="Fuzzy Cozy Socks" data-lo="8" data-hi="15">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Fuzzy Cozy Socks</h4>
+            <p>Soft, warm and always a hit.</p>
+            <span class="bb-price">$8&ndash;15</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-fuzzy-socks" data-goatcounter-title="Fuzzy Cozy Socks (build your basket)" href="https://www.amazon.com/dp/B08GHNRG5Q?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:xmas-socks" data-asin="B0BFCL53LV" data-name="Christmas Fuzzy Socks, 5 Pairs" data-lo="12" data-hi="18">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Christmas Fuzzy Socks, 5 Pairs</h4>
+            <p>Five festive pairs in a gift box.</p>
+            <span class="bb-price">$12&ndash;18</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-xmas-socks" data-goatcounter-title="Christmas Fuzzy Socks, 5 Pairs (build your basket)" href="https://www.amazon.com/dp/B0BFCL53LV?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:lindor" data-asin="B00UXI3PEM" data-name="Lindt Lindor Truffles" data-lo="5" data-hi="15">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Lindt Lindor Truffles</h4>
+            <p>Melt-in-your-mouth chocolate.</p>
+            <span class="bb-price">$5&ndash;15</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-lindor" data-goatcounter-title="Lindt Lindor Truffles (build your basket)" href="https://www.amazon.com/dp/B00UXI3PEM?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:ferrero" data-asin="B01BDI89SW" data-name="Ferrero Collection, 24 ct" data-lo="12" data-hi="18">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:#c9a15a" title="gold"></span>
+            <h4>Ferrero Collection, 24 ct</h4>
+            <p>A gold box of assorted chocolates.</p>
+            <span class="bb-price">$12&ndash;18</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-ferrero" data-goatcounter-title="Ferrero Collection, 24 ct (build your basket)" href="https://www.amazon.com/dp/B01BDI89SW?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:scrunchies" data-asin="B0BLVTZ5GZ" data-name="Red Velvet Scrunchies" data-lo="8" data-hi="12">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Red Velvet Scrunchies</h4>
+            <p>A small luxe touch she will wear daily.</p>
+            <span class="bb-price">$8&ndash;12</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-scrunchies" data-goatcounter-title="Red Velvet Scrunchies (build your basket)" href="https://www.amazon.com/dp/B0BLVTZ5GZ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:green-scrunchies" data-asin="B08KZHSFGP" data-name="Green Velvet Scrunchies" data-lo="6" data-hi="10">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:#3f6b4f" title="green"></span>
+            <h4>Green Velvet Scrunchies</h4>
+            <p>Deep green velvet, two in a pack.</p>
+            <span class="bb-price">$6&ndash;10</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-green-scrunchies" data-goatcounter-title="Green Velvet Scrunchies (build your basket)" href="https://www.amazon.com/dp/B08KZHSFGP?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:red-socks" data-asin="B0HCZKSBZK" data-name="Fluffy Red Socks" data-lo="8" data-hi="15">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Fluffy Red Socks</h4>
+            <p>Cozy, festive and always a hit.</p>
+            <span class="bb-price">$8&ndash;15</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-red-socks" data-goatcounter-title="Fluffy Red Socks (build your basket)" href="https://www.amazon.com/dp/B0HCZKSBZK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:blue-socks" data-asin="B01FMWBTOQ" data-name="Blue Snowflake Fuzzy Socks" data-lo="12" data-hi="18">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:#9db8d3" title="blue"></span>
+            <h4>Blue Snowflake Fuzzy Socks</h4>
+            <p>Marshmallow blue, three pairs.</p>
+            <span class="bb-price">$12&ndash;18</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-blue-socks" data-goatcounter-title="Blue Snowflake Fuzzy Socks (build your basket)" href="https://www.amazon.com/dp/B01FMWBTOQ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:lindor-white" data-asin="B01IVNQO7A" data-name="Lindor White Chocolate Truffles" data-lo="8" data-hi="14">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:#f6f2ec" title="white"></span>
+            <h4>Lindor White Chocolate Truffles</h4>
+            <p>Snowy white wrappers.</p>
+            <span class="bb-price">$8&ndash;14</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-lindor-white" data-goatcounter-title="Lindor White Chocolate Truffles (build your basket)" href="https://www.amazon.com/dp/B01IVNQO7A?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:stanley-rose" data-asin="B0BD6XRYK8" data-name="Stanley Quencher, Rose Quartz" data-lo="35" data-hi="45">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:#f2b8c6" title="pink"></span>
+            <h4>Stanley Quencher, Rose Quartz</h4>
+            <p>The 40 oz tumbler in blush pink.</p>
+            <span class="bb-price">$35&ndash;45</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-stanley-rose" data-goatcounter-title="Stanley Quencher, Rose Quartz (build your basket)" href="https://www.amazon.com/dp/B0BD6XRYK8?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="extras:green-box" data-asin="B0HJLRVTZN" data-name="Green Christmas Gift Box" data-lo="25" data-hi="40">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-2-4-6-4-6-1s6 1 6 1zM12 9c2-4 6-4 6-1s-6 1-6 1z"/></svg></span>
+            <span class="bb-sw" style="--sw:#3f6b4f" title="green"></span>
+            <h4>Green Christmas Gift Box</h4>
+            <p>Six little gifts in one green box.</p>
+            <span class="bb-price">$25&ndash;40</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-her-extras-green-box" data-goatcounter-title="Green Christmas Gift Box (build your basket)" href="https://www.amazon.com/dp/B0HJLRVTZN?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+          </div>
+          <div class="bb-panel" id="for-him" role="tabpanel" aria-labelledby="tab-him" data-who="him" hidden>
+      <div class="bb-step reveal" data-step="basket" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">1</span><h3>Pick a basket</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="basket:wicker" data-asin="B0922JTTRF" data-name="Wicker Basket with Handle" data-lo="20" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 9H5z"/><path d="M7 10l3-6M17 10l-3-6"/><path d="M8 14v2M12 14v2M16 14v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#c9a77c" title="natural"></span>
+            <h4>Wicker Basket with Handle</h4>
+            <p>Sturdy and classic.</p>
+            <span class="bb-price">$20&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-basket-wicker" data-goatcounter-title="Wicker Basket with Handle (build your basket)" href="https://www.amazon.com/dp/B0922JTTRF?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="basket:rope" data-asin="B0HHSN79D6" data-name="Large Cotton Rope Basket" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h18l-2 9H5z"/><path d="M7 10l3-6M17 10l-3-6"/><path d="M8 14v2M12 14v2M16 14v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#f6f2ec" title="white"></span>
+            <h4>Large Cotton Rope Basket</h4>
+            <p>Room for the blanket and the big stuff.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-basket-rope" data-goatcounter-title="Large Cotton Rope Basket (build your basket)" href="https://www.amazon.com/dp/B0HHSN79D6?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="pajamas" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">2</span><h3>Pick 1 pajama pants</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="pajamas:flannel" data-asin="B07K6FBRGH" data-name="Plaid Flannel Pajama Pants" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 3 4-3 4 3-2 4-2-1v12H8V9L6 10 4 6z"/><path d="M12 6v15"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Plaid Flannel Pajama Pants</h4>
+            <p>Fleece-lined, with pockets.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-pajamas-flannel" data-goatcounter-title="Plaid Flannel Pajama Pants (build your basket)" href="https://www.amazon.com/dp/B07K6FBRGH?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="pajamas:wide" data-asin="B0FKSV8HPP" data-name="Plaid Lounge Pants" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 3 4-3 4 3-2 4-2-1v12H8V9L6 10 4 6z"/><path d="M12 6v15"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Plaid Lounge Pants</h4>
+            <p>Relaxed fit with a drawstring.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-pajamas-wide" data-goatcounter-title="Plaid Lounge Pants (build your basket)" href="https://www.amazon.com/dp/B0FKSV8HPP?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="pajamas:brown-plaid" data-asin="B0DJQ2N57K" data-name="Black and Brown Plaid Pants" data-lo="18" data-hi="28">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 3 4-3 4 3-2 4-2-1v12H8V9L6 10 4 6z"/><path d="M12 6v15"/></svg></span>
+            <span class="bb-sw" style="--sw:#6b4a35" title="brown"></span>
+            <h4>Black and Brown Plaid Pants</h4>
+            <p>Flannel in warm chocolate tones.</p>
+            <span class="bb-price">$18&ndash;28</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-pajamas-brown-plaid" data-goatcounter-title="Black and Brown Plaid Pants (build your basket)" href="https://www.amazon.com/dp/B0DJQ2N57K?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="slippers" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">3</span><h3>Pick 1 pair of slippers</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="slippers:moc" data-asin="B07S1TVX9P" data-name="Fuzzy Moccasin Slippers" data-lo="20" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15c0-4 2-8 5-8s4 3 4 6c0 4-2 7-5 7s-4-2-4-5z"/><path d="M5 12c2 1 5 1 7 0"/><path d="M15 9c2-1 5 0 5 4 0 4-2 7-4 7"/></svg></span>
+            <span class="bb-sw" style="--sw:#6b4a35" title="brown"></span>
+            <h4>Fuzzy Moccasin Slippers</h4>
+            <p>Memory foam, indoor and outdoor sole.</p>
+            <span class="bb-price">$20&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-slippers-moc" data-goatcounter-title="Fuzzy Moccasin Slippers (build your basket)" href="https://www.amazon.com/dp/B07S1TVX9P?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="slippers:moc-2" data-asin="B08BR7TCZD" data-name="Memory Foam Moccasins" data-lo="20" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15c0-4 2-8 5-8s4 3 4 6c0 4-2 7-5 7s-4-2-4-5z"/><path d="M5 12c2 1 5 1 7 0"/><path d="M15 9c2-1 5 0 5 4 0 4-2 7-4 7"/></svg></span>
+            <span class="bb-sw" style="--sw:#6b4a35" title="brown"></span>
+            <h4>Memory Foam Moccasins</h4>
+            <p>Warm lining, classic look.</p>
+            <span class="bb-price">$20&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-slippers-moc-2" data-goatcounter-title="Memory Foam Moccasins (build your basket)" href="https://www.amazon.com/dp/B08BR7TCZD?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="beanie" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">4</span><h3>Pick 1 beanie</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="beanie:carhartt-brown" data-asin="B0CPTH88BL" data-name="Carhartt Cuffed Beanie, Brown" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0"/><rect x="3" y="16" width="18" height="4" rx="1.5"/><circle cx="12" cy="5" r="1.6"/></svg></span>
+            <span class="bb-sw" style="--sw:#6b4a35" title="brown"></span>
+            <h4>Carhartt Cuffed Beanie, Brown</h4>
+            <p>The beanie every guy wears.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-beanie-carhartt-brown" data-goatcounter-title="Carhartt Cuffed Beanie, Brown (build your basket)" href="https://www.amazon.com/dp/B0CPTH88BL?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="beanie:carhartt-sand" data-asin="B0CPTGB38W" data-name="Carhartt Cuffed Beanie, Sandstone" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0"/><rect x="3" y="16" width="18" height="4" rx="1.5"/><circle cx="12" cy="5" r="1.6"/></svg></span>
+            <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
+            <h4>Carhartt Cuffed Beanie, Sandstone</h4>
+            <p>Neutral and easy to match.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-beanie-carhartt-sand" data-goatcounter-title="Carhartt Cuffed Beanie, Sandstone (build your basket)" href="https://www.amazon.com/dp/B0CPTGB38W?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="beanie:carhartt-plaited" data-asin="B0DNJ6HQ88" data-name="Carhartt Plaited Beanie" data-lo="18" data-hi="28">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0"/><rect x="3" y="16" width="18" height="4" rx="1.5"/><circle cx="12" cy="5" r="1.6"/></svg></span>
+            <span class="bb-sw" style="--sw:#6b4a35" title="brown"></span>
+            <h4>Carhartt Plaited Beanie</h4>
+            <p>Brown and green knit.</p>
+            <span class="bb-price">$18&ndash;28</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-beanie-carhartt-plaited" data-goatcounter-title="Carhartt Plaited Beanie (build your basket)" href="https://www.amazon.com/dp/B0DNJ6HQ88?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="blanket" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">5</span><h3>Pick 1 blanket</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="blanket:bedelite" data-asin="B0CGV63YB2" data-name="Black and Red Plaid Sherpa" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M3 14h18M9 5v14M15 5v14"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Black and Red Plaid Sherpa</h4>
+            <p>Thick, warm, cabin style.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-blanket-bedelite" data-goatcounter-title="Black and Red Plaid Sherpa (build your basket)" href="https://www.amazon.com/dp/B0CGV63YB2?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="blanket:catalonia" data-asin="B075GKR5W2" data-name="Buffalo Plaid Sherpa Throw" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M3 14h18M9 5v14M15 5v14"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Buffalo Plaid Sherpa Throw</h4>
+            <p>Reversible and very soft.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-blanket-catalonia" data-goatcounter-title="Buffalo Plaid Sherpa Throw (build your basket)" href="https://www.amazon.com/dp/B075GKR5W2?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="grooming" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">6</span><h3>Pick 1 grooming set</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="grooming:dove" data-asin="B0CNTVW12F" data-name="Dove Men+Care Gift Set" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="6" height="13" rx="2"/><path d="M7 8V5h2v3"/><rect x="14" y="11" width="5" height="10" rx="1.5"/><path d="M15 11V9h3v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#2b2b2b" title="black"></span>
+            <h4>Dove Men+Care Gift Set</h4>
+            <p>Body wash and care in one box.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-grooming-dove" data-goatcounter-title="Dove Men+Care Gift Set (build your basket)" href="https://www.amazon.com/dp/B0CNTVW12F?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="grooming:old-spice" data-asin="B0FNSYCS4P" data-name="Old Spice Holiday Gift Pack" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="6" height="13" rx="2"/><path d="M7 8V5h2v3"/><rect x="14" y="11" width="5" height="10" rx="1.5"/><path d="M15 11V9h3v2"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Old Spice Holiday Gift Pack</h4>
+            <p>Four essentials, holiday edition.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-grooming-old-spice" data-goatcounter-title="Old Spice Holiday Gift Pack (build your basket)" href="https://www.amazon.com/dp/B0FNSYCS4P?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="tumbler" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">7</span><h3>Pick 1 tumbler</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="tumbler:stanley" data-asin="B0CRMP3RQT" data-name="Stanley Quencher 40 oz" data-lo="35" data-hi="45">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h11l-1.2 15H7.2z"/><path d="M5 6h13"/><path d="M13 6l1-4"/><path d="M17 9h1.5a2 2 0 0 1 0 4H16.5"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Stanley Quencher 40 oz</h4>
+            <p>The tumbler that goes everywhere.</p>
+            <span class="bb-price">$35&ndash;45</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-tumbler-stanley" data-goatcounter-title="Stanley Quencher 40 oz (build your basket)" href="https://www.amazon.com/dp/B0CRMP3RQT?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="tumbler:owala" data-asin="B0BZYCJK89" data-name="Owala FreeSip Bottle" data-lo="25" data-hi="35">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h11l-1.2 15H7.2z"/><path d="M5 6h13"/><path d="M13 6l1-4"/><path d="M17 9h1.5a2 2 0 0 1 0 4H16.5"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Owala FreeSip Bottle</h4>
+            <p>Sip or swig, no leaks.</p>
+            <span class="bb-price">$25&ndash;35</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-tumbler-owala" data-goatcounter-title="Owala FreeSip Bottle (build your basket)" href="https://www.amazon.com/dp/B0BZYCJK89?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="socks" data-max="1">
+        <div class="bb-step-h"><span class="bb-num">8</span><h3>Pick 1 pack of socks</h3><span class="bb-hint">Pick 1</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="socks:merino" data-asin="B0BGN95SQG" data-name="Merino Wool Crew Socks, 5 Pairs" data-lo="18" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h6v8l3 4a3 3 0 0 1-4.5 4L8 14z"/><path d="M8 6h6"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Merino Wool Crew Socks, 5 Pairs</h4>
+            <p>Thick and warm for winter.</p>
+            <span class="bb-price">$18&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-socks-merino" data-goatcounter-title="Merino Wool Crew Socks, 5 Pairs (build your basket)" href="https://www.amazon.com/dp/B0BGN95SQG?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="socks:wool-box" data-asin="B0FHB17WG1" data-name="Wool Socks in a Gift Box" data-lo="15" data-hi="25">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h6v8l3 4a3 3 0 0 1-4.5 4L8 14z"/><path d="M8 6h6"/></svg></span>
+            <span class="bb-sw" style="--sw:conic-gradient(#b3263a 0 33%,#3f6b4f 0 66%,#ecdfca 0)" title="print"></span>
+            <h4>Wool Socks in a Gift Box</h4>
+            <p>Five cozy pairs, ready to give.</p>
+            <span class="bb-price">$15&ndash;25</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-socks-wool-box" data-goatcounter-title="Wool Socks in a Gift Box (build your basket)" href="https://www.amazon.com/dp/B0FHB17WG1?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bb-step reveal" data-step="snacks" data-max="2">
+        <div class="bb-step-h"><span class="bb-num">9</span><h3>Pick 2 snacks</h3><span class="bb-hint">Pick up to 2</span></div>
+        <div class="bb-opts">
+          <div class="bb-opt" data-id="snacks:jerky" data-asin="B07NR7694X" data-name="Jack Link&#x27;s Beef Jerky, 20 Pack" data-lo="20" data-hi="30">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 3 1 15H6L7 6z"/><path d="M7 6h10"/><path d="M10 12h4M10 15h4"/></svg></span>
+            <span class="bb-sw" style="--sw:#2b2b2b" title="black"></span>
+            <h4>Jack Link&#x27;s Beef Jerky, 20 Pack</h4>
+            <p>The snack that disappears first.</p>
+            <span class="bb-price">$20&ndash;30</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-snacks-jerky" data-goatcounter-title="Jack Link&#x27;s Beef Jerky, 20 Pack (build your basket)" href="https://www.amazon.com/dp/B07NR7694X?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="snacks:rocher" data-asin="B002Y1Z80U" data-name="Ferrero Rocher, 24 ct" data-lo="12" data-hi="18">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 3 1 15H6L7 6z"/><path d="M7 6h10"/><path d="M10 12h4M10 15h4"/></svg></span>
+            <span class="bb-sw" style="--sw:#c9a15a" title="gold"></span>
+            <h4>Ferrero Rocher, 24 ct</h4>
+            <p>Classic hazelnut chocolates.</p>
+            <span class="bb-price">$12&ndash;18</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-snacks-rocher" data-goatcounter-title="Ferrero Rocher, 24 ct (build your basket)" href="https://www.amazon.com/dp/B002Y1Z80U?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+          <div class="bb-opt" data-id="snacks:lindor" data-asin="B00UXI3PEM" data-name="Lindt Lindor Truffles" data-lo="5" data-hi="15">
+            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 3 1 15H6L7 6z"/><path d="M7 6h10"/><path d="M10 12h4M10 15h4"/></svg></span>
+            <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
+            <h4>Lindt Lindor Truffles</h4>
+            <p>Melt-in-your-mouth chocolate.</p>
+            <span class="bb-price">$5&ndash;15</span>
+            <div class="bb-act">
+              <button type="button" class="bb-pick" aria-pressed="false">Pick</button>
+              <a class="bb-view" data-goatcounter-click="amazon-build-him-snacks-lindor" data-goatcounter-title="Lindt Lindor Truffles (build your basket)" href="https://www.amazon.com/dp/B00UXI3PEM?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a>
+            </div>
+          </div>
+        </div>
+      </div>
+          </div>
+        </div>
+        <aside class="bb-cart" id="my-basket" aria-live="polite">
+          <h3>Your basket</h3>
+          <p class="sub" data-sub>For her</p>
+          <ul data-list></ul>
+          <p class="empty" data-empty>Nothing yet. Tap <b>Pick</b> on anything you like.</p>
+          <div class="bb-sum"><span><span data-count>0</span> items</span><b data-total>$0</b></div>
+          <a class="btn btn-brand bb-go off" data-go data-goatcounter-click="amazon-build-add-to-cart" data-goatcounter-title="Add basket to Amazon cart (build your basket)" href="#" rel="sponsored nofollow noopener" target="_blank">Add all to Amazon cart</a>
+          <button type="button" class="bb-clear" data-clear>Start over</button>
+          <p class="fine">Prices are estimated ranges and change often on Amazon.</p>
+        </aside>
       </div>
     </div>
   </section>
 
-  <section id="santa-mug-baskets" class="by-basket" style="--acc:#d24f6c;--acc-soft:#fde7ec">
-    <div class="wrap by-grid">
-      <figure class="by-photo reveal">
-        <img src="../assets/img/basket-santa-mugs.jpg" alt="Two Santa face mugs filled with pink lip products, hand sanitizer mists, fluffy socks and candy canes" loading="lazy" onerror="this.parentNode.classList.add('by-noimg')">
-        <div class="by-ph"><span>Agora</span><strong>The Santa mug baskets<br><em>for your girls</em></strong></div>
-        <figcaption>Basket styled with AI. Every item on the list is a real Amazon find.</figcaption>
-      </figure>
-      <div class="by-list reveal">
-        <span class="by-kind">For teens & best friends · Under $45</span>
-        <h2>The Santa mug baskets<br><em>for your girls</em></h2>
-        <p class="by-intro">Make two, three or five: one Santa mug per friend, filled with pink beauty treats and a pair of fluffy socks.</p>
-        <ol>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="12" data-hi="22" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">The base</span><h4>Santa Face Mug</h4><p>Red and white ceramic, so cute on the shelf after Christmas.</p></div>
-            <span class="by-price">$12&ndash;22</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-santa-face-mug" data-goatcounter-title="Santa Face Mug (build your basket)" href="https://www.amazon.com/s?k=santa+face+mug+ceramic&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="15" data-hi="24" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Beauty</span><h4>Lip Sleeping Mask</h4><p>The cult berry lip mask in a mini jar.</p></div>
-            <span class="by-price">$15&ndash;24</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-lip-sleeping-mask" data-goatcounter-title="Lip Sleeping Mask (build your basket)" href="https://www.amazon.com/dp/B07XXPHQZK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="6" data-hi="15" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Beauty</span><h4>Tinted Lip Oil</h4><p>A glossy pink lip oil she will carry everywhere.</p></div>
-            <span class="by-price">$6&ndash;15</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-tinted-lip-oil" data-goatcounter-title="Tinted Lip Oil (build your basket)" href="https://www.amazon.com/s?k=tinted+lip+oil+pink&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="9" data-hi="15" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Practical</span><h4>Pink Hand Sanitizer Mist</h4><p>Pocket size, smells amazing.</p></div>
-            <span class="by-price">$9&ndash;15</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-pink-hand-sanitizer-mist" data-goatcounter-title="Pink Hand Sanitizer Mist (build your basket)" href="https://www.amazon.com/s?k=pink+hydrating+hand+sanitizer+mist&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="8" data-hi="15" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Cozy</span><h4>Pink Fluffy Socks</h4><p>Striped or Fair Isle, the fluffier the better.</p></div>
-            <span class="by-price">$8&ndash;15</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-pink-fluffy-socks" data-goatcounter-title="Pink Fluffy Socks (build your basket)" href="https://www.amazon.com/s?k=pink+fluffy+socks+women+christmas&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="4" data-hi="10" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Sweet</span><h4>Candy Canes</h4><p>Two in every mug, sticking out like a bouquet.</p></div>
-            <span class="by-price">$4&ndash;10</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-candy-canes" data-goatcounter-title="Candy Canes (build your basket)" href="https://www.amazon.com/s?k=candy+canes+individually+wrapped&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="6" data-hi="10" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Finishing touch</span><h4>Pink Crinkle Paper</h4><p>Fills the bottom so everything stands up.</p></div>
-            <span class="by-price">$6&ndash;10</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-santa-mug-baskets-pink-crinkle-paper" data-goatcounter-title="Pink Crinkle Paper (build your basket)" href="https://www.amazon.com/s?k=pink+crinkle+paper+shred&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-        </ol>
-        <p class="by-total" aria-live="polite">Your basket: <b class="n"></b> items &middot; about <b class="r"></b></p>
-      </div>
-    </div>
-  </section>
-
-  <section id="basket-for-him" class="by-basket by-flip" style="--acc:#6b4a35;--acc-soft:#f1e8df">
-    <div class="wrap by-grid">
-      <figure class="by-photo reveal">
-        <img src="../assets/img/basket-for-him.jpg" alt="Wicker basket for him with a brown cap, white crew socks, a black tumbler, headphones, grooming products and beef jerky" loading="lazy" onerror="this.parentNode.classList.add('by-noimg')">
-        <div class="by-ph"><span>Agora</span><strong>The Christmas basket<br><em>for him</em></strong></div>
-        <figcaption>Basket styled with AI. Every item on the list is a real Amazon find.</figcaption>
-      </figure>
-      <div class="by-list reveal">
-        <span class="by-kind">For him · Under $150</span>
-        <h2>The Christmas basket<br><em>for him</em></h2>
-        <p class="by-intro">Brown, cream and black. A cap, cozy socks, a good tumbler and his favorite snacks: the basket he did not know he needed.</p>
-        <ol>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="35" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">The base</span><h4>Large Wicker Gift Basket</h4><p>Wide and sturdy, with room for the big stuff.</p></div>
-            <span class="by-price">$20&ndash;35</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-large-wicker-gift-basket" data-goatcounter-title="Large Wicker Gift Basket (build your basket)" href="https://www.amazon.com/s?k=large+wicker+gift+basket+empty&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="12" data-hi="25" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Style</span><h4>Brown Baseball Cap</h4><p>A clean classic cap in a warm brown.</p></div>
-            <span class="by-price">$12&ndash;25</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-brown-baseball-cap" data-goatcounter-title="Brown Baseball Cap (build your basket)" href="https://www.amazon.com/s?k=brown+baseball+cap+men&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="12" data-hi="20" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Cozy</span><h4>Athletic Crew Socks</h4><p>A fresh pack of white crew socks, always useful.</p></div>
-            <span class="by-price">$12&ndash;20</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-athletic-crew-socks" data-goatcounter-title="Athletic Crew Socks (build your basket)" href="https://www.amazon.com/s?k=mens+athletic+crew+socks+white&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="20" data-hi="35" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Practical</span><h4>Insulated Tumbler with Handle</h4><p>Keeps his coffee hot all morning.</p></div>
-            <span class="by-price">$20&ndash;35</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-insulated-tumbler-with-handle" data-goatcounter-title="Insulated Tumbler with Handle (build your basket)" href="https://www.amazon.com/s?k=insulated+stainless+steel+mug+with+handle+black&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="15" data-hi="35" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Grooming</span><h4>Face Wash and Grooming Set</h4><p>A simple routine in one box.</p></div>
-            <span class="by-price">$15&ndash;35</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-face-wash-and-grooming-set" data-goatcounter-title="Face Wash and Grooming Set (build your basket)" href="https://www.amazon.com/s?k=mens+grooming+gift+set+face+wash&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="10" data-hi="25" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Snack</span><h4>Beef Jerky Pack</h4><p>The snack that disappears first.</p></div>
-            <span class="by-price">$10&ndash;25</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-beef-jerky-pack" data-goatcounter-title="Beef Jerky Pack (build your basket)" href="https://www.amazon.com/s?k=beef+jerky+gift+pack&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="25" data-hi="60" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Tech</span><h4>Wireless Earbuds</h4><p>For the gym, the commute and long calls.</p></div>
-            <span class="by-price">$25&ndash;60</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-wireless-earbuds" data-goatcounter-title="Wireless Earbuds (build your basket)" href="https://www.amazon.com/s?k=wireless+earbuds&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-          <li>
-            <label class="by-check"><input type="checkbox" data-lo="6" data-hi="10" checked><span></span></label>
-            <div class="by-t"><span class="by-cat">Finishing touch</span><h4>Brown Satin Ribbon</h4><p>A big brown bow ties it all together.</p></div>
-            <span class="by-price">$6&ndash;10</span>
-            <a class="by-btn" data-goatcounter-click="amazon-build-basket-for-him-brown-satin-ribbon" data-goatcounter-title="Brown Satin Ribbon (build your basket)" href="https://www.amazon.com/s?k=brown+satin+ribbon+wide&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-          </li>
-        </ol>
-        <p class="by-total" aria-live="polite">Your basket: <b class="n"></b> items &middot; about <b class="r"></b></p>
-      </div>
-    </div>
-  </section>
-
-  <section id="finishing-touches" class="by-finish">
+  <section class="bf">
     <div class="wrap">
       <h2 class="section-title reveal">The finishing touches</h2>
-      <p class="section-intro reveal">The secret to a basket that looks store-bought: fill the bottom, wrap it, add a bow.</p>
-      <div class="by-fins">
-        <div class="by-fin reveal">
-          <h4>Kraft Crinkle Paper</h4><p>Fills any base and holds the gifts upright.</p><span class="by-price">$6&ndash;10</span>
-          <a class="by-btn" data-goatcounter-click="amazon-build-finishing-kraft-crinkle-paper" data-goatcounter-title="Kraft Crinkle Paper (build your basket)" href="https://www.amazon.com/s?k=kraft+crinkle+paper+shred&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-        </div>
-        <div class="by-fin reveal">
-          <h4>Clear Cellophane Basket Bags</h4><p>Wrap the whole basket like a florist does.</p><span class="by-price">$8&ndash;14</span>
-          <a class="by-btn" data-goatcounter-click="amazon-build-finishing-clear-cellophane-basket-bags" data-goatcounter-title="Clear Cellophane Basket Bags (build your basket)" href="https://www.amazon.com/s?k=clear+cellophane+gift+basket+bags&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-        </div>
-        <div class="by-fin reveal">
-          <h4>Christmas Gift Tags</h4><p>Write her name and a little note.</p><span class="by-price">$5&ndash;10</span>
-          <a class="by-btn" data-goatcounter-click="amazon-build-finishing-christmas-gift-tags" data-goatcounter-title="Christmas Gift Tags (build your basket)" href="https://www.amazon.com/s?k=christmas+gift+tags+kraft&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-        </div>
-        <div class="by-fin reveal">
-          <h4>Velvet Ribbon Set</h4><p>Red, green and cream for every basket.</p><span class="by-price">$8&ndash;14</span>
-          <a class="by-btn" data-goatcounter-click="amazon-build-finishing-velvet-ribbon-set" data-goatcounter-title="Velvet Ribbon Set (build your basket)" href="https://www.amazon.com/s?k=velvet+ribbon+christmas+set&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
-        </div>
+      <p class="section-intro reveal">The secret to a basket that looks store-bought.</p>
+      <div class="bf-grid reveal">
+        <a class="bf-item" data-goatcounter-click="amazon-build-finishing-0" data-goatcounter-title="Crinkle Paper Filler (build your basket)" href="https://www.amazon.com/s?k=kraft+crinkle+paper+shred&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank"><b>Crinkle Paper Filler</b><span>Fills the bottom so every gift stands up.</span></a>
+        <a class="bf-item" data-goatcounter-click="amazon-build-finishing-1" data-goatcounter-title="Clear Cellophane Basket Bags (build your basket)" href="https://www.amazon.com/s?k=clear+cellophane+gift+basket+bags&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank"><b>Clear Cellophane Basket Bags</b><span>Wrap it like a florist does.</span></a>
+        <a class="bf-item" data-goatcounter-click="amazon-build-finishing-2" data-goatcounter-title="Christmas Gift Tags (build your basket)" href="https://www.amazon.com/s?k=christmas+gift+tags+kraft&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank"><b>Christmas Gift Tags</b><span>For her name and a little note.</span></a>
+        <a class="bf-item" data-goatcounter-click="amazon-build-finishing-3" data-goatcounter-title="Velvet Ribbon (build your basket)" href="https://www.amazon.com/s?k=velvet+ribbon+christmas+1+inch&tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank"><b>Velvet Ribbon</b><span>One big bow makes it look luxe.</span></a>
       </div>
-      <p class="by-note">Prices are approximate ranges and change often on Amazon.</p>
     </div>
   </section>
 
-  <div class="by-more wrap reveal">
-    <p>Rather give a basket that is already done?</p>
+  <div class="bm wrap reveal">
+    <p>Rather give a basket that is already put together?</p>
     <a class="btn btn-brand" href="christmas.html#top-gifts">Ready-made Christmas baskets</a>
     <a class="btn btn-ghost" href="christmas.html">Christmas gifts for her</a>
   </div>
 </main>
+
+<div class="bb-bar" aria-hidden="true"><span><b data-bcount>0</b> items &middot; <b data-btotal>$0</b></span><a href="#my-basket">See my basket</a></div>
+
 <footer class="site">
   <div class="wrap">
     <p>As an Amazon Associate I earn from qualifying purchases.</p>
@@ -423,21 +1272,54 @@
 var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
 els.forEach(function(e){io.observe(e)});})();
 (function(){
-  var KEY='agora-build-basket';
-  var saved={}; try{ saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(e){}
-  document.querySelectorAll('.by-basket').forEach(function(sec){
-    var boxes=sec.querySelectorAll('.by-check input');
-    boxes.forEach(function(b,i){ var k=sec.id+':'+i; if(k in saved) b.checked=!!saved[k]; });
-    function upd(){
-      var n=0,lo=0,hi=0;
-      boxes.forEach(function(b,i){ var li=b.closest('li'); li.classList.toggle('off',!b.checked); saved[sec.id+':'+i]=b.checked; if(b.checked){ n++; lo+=+b.dataset.lo; hi+=+b.dataset.hi; } });
-      sec.querySelector('.by-total .n').textContent=n;
-      sec.querySelector('.by-total .r').textContent=n?('$'+lo+'–'+hi):'$0';
-      try{ localStorage.setItem(KEY,JSON.stringify(saved)); }catch(e){}
-    }
-    boxes.forEach(function(b){ b.addEventListener('change',upd); });
-    upd();
+  var KEY='agora-build-basket-v2', TAG='cesiagarciasa-20';
+  var state={tab:'her',her:[],him:[]};
+  try{ var s=JSON.parse(localStorage.getItem(KEY)||'null'); if(s&&s.her&&s.him){ state=s; } }catch(e){}
+  var cart=document.getElementById('my-basket'), bar=document.querySelector('.bb-bar');
+  function q(sel,root){ return (root||document).querySelector(sel); }
+  function panel(w){ return document.getElementById('for-'+w); }
+  function save(){ try{ localStorage.setItem(KEY,JSON.stringify(state)); }catch(e){} }
+  function render(){
+    var w=state.tab, sel=state[w], p=panel(w);
+    document.querySelectorAll('.bb-panel').forEach(function(x){ x.hidden = x.dataset.who!==w; });
+    document.querySelectorAll('.bb-tabs button').forEach(function(b){ b.setAttribute('aria-selected', b.dataset.tab===w?'true':'false'); });
+    p.querySelectorAll('.bb-opt').forEach(function(o){ var on=sel.indexOf(o.dataset.id)>-1; o.classList.toggle('on',on); q('.bb-pick',o).setAttribute('aria-pressed',on?'true':'false'); q('.bb-pick',o).textContent=on?'Picked':'Pick'; });
+    p.querySelectorAll('.bb-step').forEach(function(st){ st.classList.toggle('done', !!st.querySelector('.bb-opt.on')); });
+    var list=q('[data-list]',cart), lo=0, hi=0, items=[];
+    list.innerHTML='';
+    sel.forEach(function(id){ var o=p.querySelector('.bb-opt[data-id="'+id+'"]'); if(!o) return; items.push(o);
+      lo+=+o.dataset.lo; hi+=+o.dataset.hi;
+      var li=document.createElement('li'); var a=document.createElement('span'); a.textContent=o.dataset.name; var b=document.createElement('span'); b.textContent='$'+o.dataset.lo+'–'+o.dataset.hi; li.appendChild(a); li.appendChild(b); list.appendChild(li); });
+    var tot=items.length?('$'+lo+'–'+hi):'$0';
+    q('[data-sub]',cart).textContent = w==='her'?'For her':'For him';
+    q('[data-empty]',cart).style.display = items.length?'none':'';
+    q('[data-count]',cart).textContent=items.length; q('[data-total]',cart).textContent=tot;
+    q('[data-bcount]',bar).textContent=items.length; q('[data-btotal]',bar).textContent=tot;
+    bar.classList.toggle('show', items.length>0);
+    var go=q('[data-go]',cart);
+    if(items.length){ var u='https://www.amazon.com/gp/aws/cart/add.html?AssociateTag='+TAG;
+      items.forEach(function(o,i){ u+='&ASIN.'+(i+1)+'='+o.dataset.asin+'&Quantity.'+(i+1)+'=1'; });
+      go.href=u; go.classList.remove('off'); } else { go.href='#'; go.classList.add('off'); }
+  }
+  document.addEventListener('click',function(e){
+    var pick=e.target.closest('.bb-pick');
+    if(pick){ var o=pick.closest('.bb-opt'), st=o.closest('.bb-step'), w=state.tab, id=o.dataset.id, sel=state[w], i=sel.indexOf(id);
+      if(i>-1){ sel.splice(i,1); } else {
+        var max=+st.dataset.max, same=sel.filter(function(x){ return x.split(':')[0]===st.dataset.step; });
+        if(same.length>=max){ sel.splice(sel.indexOf(same[0]),1); }
+        sel.push(id); }
+      save(); render(); return; }
+    var t=e.target.closest('[data-tab]');
+    if(t){ state.tab=t.dataset.tab; save(); render(); return; }
+    var g=e.target.closest('.bi-go');
+    if(g){ state.tab=g.dataset.who; state[g.dataset.who]=g.dataset.sel.split(','); save(); render();
+      document.getElementById('builder').scrollIntoView({behavior:'smooth'}); return; }
+    if(e.target.closest('[data-clear]')){ state[state.tab]=[]; save(); render(); return; }
+    var f=e.target.closest('.bs-filter button');
+    if(f){ var oc=f.dataset.occ; document.querySelectorAll('.bs-filter button').forEach(function(b){ b.setAttribute('aria-pressed', b===f?'true':'false'); });
+      document.querySelectorAll('.bs-card').forEach(function(c){ c.hidden = oc!=='all' && (' '+c.dataset.occ+' ').indexOf(' '+oc+' ')<0; }); }
   });
+  render();
 })();
 </script>
 <script data-goatcounter="https://agorastoa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
