@@ -73,6 +73,7 @@
     .bb-opt { position:relative; }
     .bb-rope { height:46px; display:flex; align-items:center; margin-bottom:6px; }
     .bb-rope svg { filter:drop-shadow(0 4px 6px rgba(47,42,40,.12)); }
+    .bb-rope:has(.art) { height:72px; }
     .bs-note { display:flex; align-items:center; gap:10px; font-size:.8rem; color:var(--muted); background:#faf4ef; border-radius:14px; padding:8px 12px; margin:0 0 12px; }
     .bs-note svg { flex-shrink:0; }
     .bb-cart .rope-note { font-size:.78rem; color:var(--muted); background:#faf4ef; border-radius:12px; padding:8px 10px; margin-bottom:12px; }
@@ -629,7 +630,7 @@
         <div class="bb-step-h"><span class="bb-num">5</span><h3>Pick 1 pair of cozy socks</h3><span class="bb-hint">Pick 1</span></div>
         <div class="bb-opts">
           <div class="bb-opt" data-id="socks:sock-tree" data-asin="" data-name="Fuzzy Socks, Christmas Tree" data-lo="5" data-hi="9">
-            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h6v8l3 4a3 3 0 0 1-4.5 4L8 14z"/><path d="M8 6h6"/></svg></span>
+            <span class="bb-rope"><svg class="art" viewBox="0 0 80 72" width="84" aria-hidden="true"><path d="M27 6 H51 V40 L64 52 C70 58 64 70 55 66 L30 52 C27 50 27 48 27 46 Z" fill="#f8f2e7" stroke="#e3d6c2" stroke-width="2" stroke-linejoin="round"/><path d="M27 12 H51" stroke="#eadfcd" stroke-width="3"/><path d="M39 18 L45 29 H33 Z" fill="#3f7a4a"/><rect x="38" y="29" width="2" height="3" fill="#7a5235"/></svg></span>
             <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
             <h4>Fuzzy Socks, Christmas Tree</h4>
             <p>Cream fuzzy socks with a tiny embroidered tree.</p>
@@ -640,7 +641,7 @@
             </div>
           </div>
           <div class="bb-opt" data-id="socks:sock-reindeer" data-asin="" data-name="Fuzzy Socks, Reindeer" data-lo="5" data-hi="9">
-            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h6v8l3 4a3 3 0 0 1-4.5 4L8 14z"/><path d="M8 6h6"/></svg></span>
+            <span class="bb-rope"><svg class="art" viewBox="0 0 80 72" width="84" aria-hidden="true"><path d="M27 6 H51 V40 L64 52 C70 58 64 70 55 66 L30 52 C27 50 27 48 27 46 Z" fill="#f8f2e7" stroke="#e3d6c2" stroke-width="2" stroke-linejoin="round"/><path d="M27 12 H51" stroke="#eadfcd" stroke-width="3"/><path d="M35 19 l-3 -4 M35 19 l-1 -5 M43 19 l3 -4 M43 19 l1 -5" stroke="#7a5235" stroke-width="1.6" stroke-linecap="round"/><circle cx="39" cy="24" r="5" fill="#8a5a3b"/><circle cx="39" cy="27" r="1.8" fill="#d0262e"/></svg></span>
             <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
             <h4>Fuzzy Socks, Reindeer</h4>
             <p>Cream fuzzy socks with a little reindeer.</p>
@@ -651,7 +652,7 @@
             </div>
           </div>
           <div class="bb-opt" data-id="socks:sock-snowman" data-asin="" data-name="Fuzzy Socks, Snowman" data-lo="5" data-hi="9">
-            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h6v8l3 4a3 3 0 0 1-4.5 4L8 14z"/><path d="M8 6h6"/></svg></span>
+            <span class="bb-rope"><svg class="art" viewBox="0 0 80 72" width="84" aria-hidden="true"><path d="M27 6 H51 V40 L64 52 C70 58 64 70 55 66 L30 52 C27 50 27 48 27 46 Z" fill="#f8f2e7" stroke="#e3d6c2" stroke-width="2" stroke-linejoin="round"/><path d="M27 12 H51" stroke="#eadfcd" stroke-width="3"/><circle cx="39" cy="28" r="4.5" fill="#fff" stroke="#cfc6b8"/><circle cx="39" cy="21" r="3.4" fill="#fff" stroke="#cfc6b8"/><rect x="36" y="14" width="6" height="4" fill="#222"/><rect x="34.5" y="17.5" width="9" height="1.5" fill="#222"/><path d="M36 24 h6" stroke="#d0262e" stroke-width="1.6"/></svg></span>
             <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
             <h4>Fuzzy Socks, Snowman</h4>
             <p>Cream fuzzy socks with a tiny snowman.</p>
@@ -662,7 +663,7 @@
             </div>
           </div>
           <div class="bb-opt" data-id="socks:sock-santa" data-asin="" data-name="Fuzzy Socks, Santa" data-lo="5" data-hi="9">
-            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h6v8l3 4a3 3 0 0 1-4.5 4L8 14z"/><path d="M8 6h6"/></svg></span>
+            <span class="bb-rope"><svg class="art" viewBox="0 0 80 72" width="84" aria-hidden="true"><path d="M27 6 H51 V40 L64 52 C70 58 64 70 55 66 L30 52 C27 50 27 48 27 46 Z" fill="#f8f2e7" stroke="#e3d6c2" stroke-width="2" stroke-linejoin="round"/><path d="M27 12 H51" stroke="#eadfcd" stroke-width="3"/><circle cx="39" cy="24" r="5.5" fill="#d0262e"/><circle cx="39" cy="24" r="3" fill="#f6d6c4"/><path d="M35 26 Q39 32 43 26" fill="#fff"/><path d="M34 21 Q39 13 44 21 Z" fill="#d0262e"/><circle cx="44" cy="15" r="1.6" fill="#fff"/></svg></span>
             <span class="bb-sw" style="--sw:#ecdfca" title="cream"></span>
             <h4>Fuzzy Socks, Santa</h4>
             <p>Cream fuzzy socks with a little Santa.</p>
@@ -984,7 +985,7 @@
             </div>
           </div>
           <div class="bb-opt" data-id="mug:red-bow" data-asin="" data-name="Red Striped Bow Mug" data-lo="12" data-hi="20">
-            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 10h2a2 2 0 0 1 0 5h-2"/><path d="M8 3v2M12 3v2"/></svg></span>
+            <span class="bb-rope"><svg class="art" viewBox="0 0 80 72" width="84" aria-hidden="true"><path d="M22 14 H62 V58 Q62 66 54 66 H30 Q22 66 22 58 Z" fill="#fbf8f3" stroke="#e7ddd0" stroke-width="1.5"/><rect x="26" y="14" width="4" height="52" fill="#c81d2a"/><rect x="35" y="14" width="4" height="52" fill="#c81d2a"/><rect x="44" y="14" width="4" height="52" fill="#c81d2a"/><rect x="53" y="14" width="4" height="52" fill="#c81d2a"/><ellipse cx="42" cy="14" rx="20" ry="4" fill="#c81d2a"/><ellipse cx="42" cy="14" rx="17" ry="2.6" fill="#a8121d"/><path d="M22 26 C8 26 8 52 22 52" fill="none" stroke="#c81d2a" stroke-width="5"/><path d="M14 20 L4 12 L6 28 Z M14 20 L24 12 L22 28 Z" fill="#d6202e"/><circle cx="14" cy="20" r="3.5" fill="#a8121d"/></svg></span>
             <span class="bb-sw" style="--sw:#b3263a" title="red"></span>
             <h4>Red Striped Bow Mug</h4>
             <p>Candy-cane stripes and a red bow handle.</p>
@@ -995,7 +996,7 @@
             </div>
           </div>
           <div class="bb-opt" data-id="mug:snowman-scarf" data-asin="" data-name="Snowman Mug with Knit Scarf" data-lo="12" data-hi="20">
-            <span class="bb-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h12v8a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M16 10h2a2 2 0 0 1 0 5h-2"/><path d="M8 3v2M12 3v2"/></svg></span>
+            <span class="bb-rope"><svg class="art" viewBox="0 0 80 72" width="84" aria-hidden="true"><path d="M60 28 C74 28 74 50 60 50" fill="none" stroke="#f4f1ec" stroke-width="5"/><path d="M60 28 C74 28 74 50 60 50" fill="none" stroke="#ddd4c8" stroke-width="1"/><path d="M18 14 H62 V54 Q62 68 40 68 Q18 68 18 54 Z" fill="#fbfaf7" stroke="#ddd4c8" stroke-width="1.5"/><ellipse cx="40" cy="14" rx="22" ry="4" fill="#c9a27a"/><circle cx="33" cy="26" r="1.8" fill="#222"/><circle cx="47" cy="26" r="1.8" fill="#222"/><path d="M39 30 l4 2 -4 1 z" fill="#ef8a7a"/><path d="M35 34 Q40 37 45 34" fill="none" stroke="#222" stroke-width="1.2"/><path d="M18 40 H62 V47 H18 Z" fill="#d0262e"/><rect x="20" y="40" width="4" height="7" fill="#fff"/><rect x="28" y="40" width="4" height="7" fill="#fff"/><rect x="36" y="40" width="4" height="7" fill="#fff"/><rect x="44" y="40" width="4" height="7" fill="#fff"/><rect x="52" y="40" width="4" height="7" fill="#fff"/><path d="M48 46 l6 16 h-7 z" fill="#d0262e"/><circle cx="40" cy="55" r="1.6" fill="#d0262e"/><circle cx="40" cy="61" r="1.6" fill="#d0262e"/></svg></span>
             <span class="bb-sw" style="--sw:#f6f2ec" title="white"></span>
             <h4>Snowman Mug with Knit Scarf</h4>
             <p>A sweet snowman wearing a real knit scarf.</p>
