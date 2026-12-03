@@ -45,6 +45,24 @@
     @media (min-width:861px){ #top-gifts .products{grid-template-columns:repeat(3,1fr);} }
     @media (min-width:1000px){ #cozy .products{grid-template-columns:repeat(5,1fr);} }
     .xmas-band { background: linear-gradient(135deg, rgba(18,60,47,.06), rgba(163,38,58,.06)); }
+    .bb { background: linear-gradient(160deg, #fff7f1 0%, #fbe9e4 55%, #f6dcd6 100%); }
+    .bb-grid { display:grid; grid-template-columns: 5fr 6fr; gap:48px; align-items:start; }
+    .bb-photo { margin:0; position:sticky; top:24px; }
+    .bb-photo img { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:26px; box-shadow:0 24px 50px rgba(163,38,58,.18); }
+    .bb-photo figcaption { font-size:.78rem; color:var(--muted); text-align:center; margin-top:10px; }
+    .bb-list h2 { font-family:"Fraunces", Georgia, serif; font-size:clamp(2rem,4vw,2.8rem); line-height:1.05; margin:14px 0 10px; }
+    .bb-list h2 em { color:#a3263a; }
+    .bb-intro { color:var(--muted); margin-bottom:18px; }
+    .bb-list ol { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
+    .bb-list li { display:flex; align-items:center; gap:16px; background:rgba(255,255,255,.82); border-radius:18px; padding:12px 14px 12px 18px; box-shadow:0 4px 16px rgba(163,38,58,.07); transition:transform .25s ease, box-shadow .25s ease; }
+    .bb-list li:hover { transform:translateX(4px); box-shadow:0 8px 22px rgba(163,38,58,.12); }
+    .bb-n { font-family:"Fraunces", Georgia, serif; font-size:1.5rem; color:#c9a15a; min-width:2ch; }
+    .bb-t { flex:1; min-width:0; }
+    .bb-t h3 { font-size:1rem; margin:0 0 2px; }
+    .bb-t p { font-size:.85rem; color:var(--muted); margin:0; }
+    .bb-btn { flex-shrink:0; background:linear-gradient(90deg,#a3263a,#e0485e); color:#fff; font-weight:800; font-size:.85rem; text-decoration:none; padding:9px 18px; border-radius:999px; }
+    .bb-btn:hover { filter:brightness(1.08); }
+    @media (max-width:860px){ .bb-grid { grid-template-columns:1fr; gap:28px; } .bb-photo { position:static; max-width:420px; margin:0 auto; } .bb-list { text-align:left; } }
     .diy-cta { display:flex; align-items:center; justify-content:space-between; gap:30px; }
     .diy-cta .section-title { line-height:1.1; margin:12px 0 8px; }
     .diy-cta .section-title em { color:#a3263a; }
@@ -75,6 +93,7 @@
       <p>Elegant, cozy and easy to wrap: the best Christmas gifts for her on Amazon, hand-picked so you can tick off your list from the couch.</p>
       <div class="occasions">
         <a href="#top-gifts">Top gifts</a>
+        <a href="#build-the-basket">Build the basket</a>
         <a href="#cozy">Cozy & stocking stuffers</a>
         <a href="./">All gift ideas</a>
       </div>
@@ -177,6 +196,67 @@
           <p>Snacks and treats for the host, your boss or the whole family.</p>
           <a class="btn" data-goatcounter-click="amazon-xmas-gourmet-gift-basket" data-goatcounter-title="Gourmet Gift Basket (christmas)" href="https://www.amazon.com/dp/B0G17VQSHK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop on Amazon</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="build-the-basket" class="bb">
+    <div class="wrap bb-grid">
+      <figure class="bb-photo reveal">
+        <img src="../assets/img/christmas-basket-for-her.jpg" onerror="this.onerror=null;this.src='../assets/img/gift-ideas-photo.jpg'" alt="Wicker Christmas gift basket for her with hand cream, lip balm, chocolates, mini perfumes, a snowflake mug, red socks, a candle and velvet scrunchies" loading="lazy">
+        <figcaption>Basket styled with AI. Every item below is the real product.</figcaption>
+      </figure>
+      <div class="bb-list reveal">
+        <span class="pill">Build the basket</span>
+        <h2>The Christmas basket<br><em>for her</em></h2>
+        <p class="bb-intro">Red, cream and gold. Eight little gifts she will love, in one basket you can put together in minutes.</p>
+        <ol>
+          <li>
+            <span class="bb-n">01</span>
+            <div class="bb-t"><h3>Wicker Basket with Handle</h3><p>Start here: a classic basket with a soft cream liner.</p></div>
+            <a class="bb-btn" data-goatcounter-click="amazon-xmas-basket-wicker-basket-with-handle" data-goatcounter-title="Wicker Basket with Handle (christmas basket)" href="https://www.amazon.com/dp/B0922JTTRF?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <span class="bb-n">02</span>
+            <div class="bb-t"><h3>L'Occitane Hand Cream Trio</h3><p>Three mini hand creams in a pretty gift box.</p></div>
+            <a class="bb-btn" data-goatcounter-click="amazon-xmas-basket-loccitane-hand-cream-trio" data-goatcounter-title="L'Occitane Hand Cream Trio (christmas basket)" href="https://www.amazon.com/dp/B0HFNRZ1Q8?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <span class="bb-n">03</span>
+            <div class="bb-t"><h3>Vaseline Rosy Lips</h3><p>The cult lip balm in two pocket tins.</p></div>
+            <a class="bb-btn" data-goatcounter-click="amazon-xmas-basket-vaseline-rosy-lips" data-goatcounter-title="Vaseline Rosy Lips (christmas basket)" href="https://www.amazon.com/dp/B0BBWCZLYY?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <span class="bb-n">04</span>
+            <div class="bb-t"><h3>Lindt Lindor Truffles</h3><p>A gold bag of melt-in-your-mouth chocolate.</p></div>
+            <a class="bb-btn" data-goatcounter-click="amazon-xmas-basket-lindt-lindor-truffles" data-goatcounter-title="Lindt Lindor Truffles (christmas basket)" href="https://www.amazon.com/dp/B00UXI3PEM?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <span class="bb-n">05</span>
+            <div class="bb-t"><h3>Kayali Mini Perfume Set</h3><p>Four mini scents so she can find her favorite.</p></div>
+            <a class="bb-btn" data-goatcounter-click="amazon-xmas-basket-kayali-mini-perfume-set" data-goatcounter-title="Kayali Mini Perfume Set (christmas basket)" href="https://www.amazon.com/dp/B0FXTT7BHS?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <span class="bb-n">06</span>
+            <div class="bb-t"><h3>Snowflake Mug with Gold Handle</h3><p>White and gold, for her morning coffee.</p></div>
+            <a class="bb-btn" data-goatcounter-click="amazon-xmas-basket-snowflake-mug-with-gold-handle" data-goatcounter-title="Snowflake Mug with Gold Handle (christmas basket)" href="https://www.amazon.com/dp/B0FPPH2753?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <span class="bb-n">07</span>
+            <div class="bb-t"><h3>Fluffy Red Socks</h3><p>Cozy, festive and always a hit.</p></div>
+            <a class="bb-btn" data-goatcounter-click="amazon-xmas-basket-fluffy-red-socks" data-goatcounter-title="Fluffy Red Socks (christmas basket)" href="https://www.amazon.com/dp/B0HCZKSBZK?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <span class="bb-n">08</span>
+            <div class="bb-t"><h3>Yankee Candle Cinnamon</h3><p>The scent of Christmas in a classic red jar.</p></div>
+            <a class="bb-btn" data-goatcounter-click="amazon-xmas-basket-yankee-candle-cinnamon" data-goatcounter-title="Yankee Candle Cinnamon (christmas basket)" href="https://www.amazon.com/dp/B001L2MD2E?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+          <li>
+            <span class="bb-n">09</span>
+            <div class="bb-t"><h3>Red Velvet Scrunchies</h3><p>A small luxe touch to finish the basket.</p></div>
+            <a class="bb-btn" data-goatcounter-click="amazon-xmas-basket-red-velvet-scrunchies" data-goatcounter-title="Red Velvet Scrunchies (christmas basket)" href="https://www.amazon.com/dp/B0BLVTZ5GZ?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop</a>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
