@@ -45,6 +45,12 @@
     @media (min-width:861px){ #top-gifts .products{grid-template-columns:repeat(3,1fr);} }
     @media (min-width:1000px){ #cozy .products{grid-template-columns:repeat(5,1fr);} }
     .xmas-band { background: linear-gradient(135deg, rgba(18,60,47,.06), rgba(163,38,58,.06)); }
+    .diy-cta { display:flex; align-items:center; justify-content:space-between; gap:30px; }
+    .diy-cta .section-title { line-height:1.1; margin:12px 0 8px; }
+    .diy-cta .section-title em { color:#a3263a; }
+    .diy-cta p { color:var(--muted); max-width:36em; }
+    .diy-cta .btn { flex-shrink:0; }
+    @media (max-width:760px){ .diy-cta { flex-direction:column; text-align:center; } }
   </style>
 </head>
 <body>
@@ -216,6 +222,16 @@
           <a class="btn" data-goatcounter-click="amazon-xmas-cloud-socks" data-goatcounter-title="Cloud Socks (christmas)" href="https://www.amazon.com/dp/B09319MZJN?tag=cesiagarciasa-20" rel="sponsored nofollow noopener" target="_blank">Shop on Amazon</a>
         </div>
       </div>
+    </div>
+  </section>
+  <section id="diy-basket" class="band band-warm">
+    <div class="wrap diy-cta reveal">
+      <div>
+        <span class="pill">DIY gift baskets</span>
+        <h2 class="section-title">Build your own<br><em>Christmas basket</em></h2>
+        <p>Pick a basket, then one of each: pajamas, a plushie, slippers, a blanket, a scent and sweet extras. For her or for him, with every piece on Amazon.</p>
+      </div>
+      <a class="btn btn-brand" href="build-your-basket.html">Start building</a>
     </div>
   </section>
 </main>
